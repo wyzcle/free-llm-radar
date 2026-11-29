@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-11-29 15:20 (UTC+8)** ｜ 有效条目：**150** ｜ 48h 内新增：**5** ｜ 来源：nejib1/Free-LLM(88)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(16)、linux.do(8)、rss(7)、openrouter(1)、official-pages(1)
+最后更新：**2026-11-30 04:29 (UTC+8)** ｜ 有效条目：**150** ｜ 48h 内新增：**5** ｜ 来源：nejib1/Free-LLM(88)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(16)、linux.do(8)、rss(7)、openrouter(1)、official-pages(1)
 
 ## 合规边界（先读这段）
 
