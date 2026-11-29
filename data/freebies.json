@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T19:58:16+00:00",
-  "count": 270,
+  "updated_at": "2026-11-29T07:20:30+00:00",
+  "count": 273,
   "items": [
     {
       "id": "572986645cc0",
@@ -17,7 +17,7 @@
       "confidence": "official",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-11-28T19:58:16+00:00",
+      "last_seen": "2026-11-29T07:20:30+00:00",
       "status": "active"
     },
     {
@@ -1786,7 +1786,7 @@
       "confidence": "official",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-11-28T19:58:16+00:00",
+      "last_seen": "2026-11-29T07:20:30+00:00",
       "status": "active"
     },
     {
@@ -3963,7 +3963,7 @@
       "tags": [],
       "discovered_at": "2026-11-14T22:21:09+00:00",
       "last_seen": "2026-11-15T06:24:35+00:00",
-      "status": "active"
+      "status": "stale"
     },
     {
       "id": "e5211c23480d",
@@ -4609,7 +4609,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-11-27T21:13:43+00:00",
-      "last_seen": "2026-11-28T19:58:16+00:00",
+      "last_seen": "2026-11-29T07:20:30+00:00",
       "status": "active"
     },
     {
@@ -4626,7 +4626,58 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-11-28T19:58:16+00:00",
-      "last_seen": "2026-11-28T19:58:16+00:00",
+      "last_seen": "2026-11-29T07:20:30+00:00",
+      "status": "active"
+    },
+    {
+      "id": "61d3190e90ef",
+      "title": "反重力暗改增加4倍额度消耗？被实锤后回“有意为之”直接关issue！",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3265655",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-11-29T07:20:30+00:00",
+      "last_seen": "2026-11-29T07:20:30+00:00",
+      "status": "active"
+    },
+    {
+      "id": "bcc929462f61",
+      "title": "GPT Team 5席位教程，免费开五席位",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3242161",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-11-29T07:20:30+00:00",
+      "last_seen": "2026-11-29T07:20:30+00:00",
+      "status": "active"
+    },
+    {
+      "id": "bec73daa3b82",
+      "title": "【富可敌国】 Leaflow 回归，每个用户送1亿Token，最高可以得到4亿Token，蹬得多反的多，越蹬越多",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3213459",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-11-29T07:20:30+00:00",
+      "last_seen": "2026-11-29T07:20:30+00:00",
       "status": "active"
     }
   ]
