@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-11-30 16:11 (UTC+8)** ｜ 有效条目：**151** ｜ 48h 内新增：**5** ｜ 来源：nejib1/Free-LLM(88)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(16)、rss(8)、linux.do(8)、openrouter(1)、official-pages(1)
+最后更新：**2026-12-01 09:56 (UTC+8)** ｜ 有效条目：**151** ｜ 48h 内新增：**4** ｜ 来源：nejib1/Free-LLM(88)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(16)、rss(8)、linux.do(8)、openrouter(1)、official-pages(1)
 
 ## 合规边界（先读这段）
 
@@ -40,7 +40,7 @@ _暂无条目_
 | [AnyAPI](https://anyapi.ai) | No \| Limited API calls on the Free plan (exact RPM not published) \| 100K ANY tokens per day, free models only \| See provider | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [Api.Airforce](https://api.airforce/) | No \| 1 RPM \| 1,000 requests/day \| Free plan, $0/month \| GPT-OSS 20B, GLM-4.7 Flash, Essential AI RNJ 1, Kimi K2.7 Code | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-04 |
 | [Arli AI](https://www.arliai.com/pricing) | Registration \| 1 request at a time; max 12K context tokens \| Limited trial uses per model (about 5 requests per 2 days, per third-party list) \| — \| Qwen3.5 27B Derestricted | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [AxForge](https://console.axforge.ai/) | Permanent free tier, no credit card required: 3M tokens every 30 days, shared across models. Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible.｜免费模型 4 个：qwen… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 11-18 |
+| [AxForge](https://console.axforge.ai/) | Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible.｜… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 11-18 |
 | [BazaarLink](https://bazaarlink.ai/free) | Registration \| 10 RPM (20 RPM with any credit), 2 concurrent requests \| 60 weighted units/day (120 with credit), resets 00:00 UTC \| Qwen3.7 Flash, Reflection Beam (free), Nemotron… | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-21 |
 | [BentoML](https://www.bentoml.com/) | Inference platform \| Deploy any AI/ML model anywhere, production-grade `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | [BentoML](https://www.bentoml.com/) | Inference platform \| Deploy any AI/ML model anywhere, production-grade `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
@@ -187,7 +187,7 @@ _暂无条目_
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
 | HF 论坛 | [[Concept] Tiered Dynamic-Knowledge Cognitive AI (TDK-AI)](https://discuss.huggingface.co/t/concept-tiered-dynamic-knowledge-cognitive-ai-tdk-ai/192871)：Hi all, Below is a concept I had about how to achieve an evolving model and just the basis on how a model can improve its own knowledge, pr… | — | rss | 论坛帖 | 国际 | 11-30 🆕 |
-| HF 论坛 | [Freedream-1B-Instruct-V2 published](https://discuss.huggingface.co/t/freedream-1b-instruct-v2-published/192776)：Hello, my name is Digilidaahz, a grade 8 student in China, so I am now still training my Freedream-1B model since the release of V1. The mo… | — | rss | 论坛帖 | 国际 | 11-29 🆕 |
+| HF 论坛 | [Freedream-1B-Instruct-V2 published](https://discuss.huggingface.co/t/freedream-1b-instruct-v2-published/192776)：Hello, my name is Digilidaahz, a grade 8 student in China, so I am now still training my Freedream-1B model since the release of V1. The mo… | — | rss | 论坛帖 | 国际 | 11-29 |
 | HF 论坛 | [Unifying <1 ms tabular scoring + TreeSHAP and frontier GPU LLM serving behind o…](https://discuss.huggingface.co/t/unifying-1-ms-tabular-scoring-treeshap-and-frontier-gpu-llm-serving-behind-one-zero-python-kubernetes-control-plane-smile-serve-engine-cluster/192738)：Most production AI stacks I run into split into three disconnected deployments: a Python microservice for tabular scoring and SHAP explanat… | — | rss | 论坛帖 | 国际 | 11-28 |
 | HF 论坛 | [# 🚀 New Free Kaggle AI Workflow + Full Video Tutorial!](https://discuss.huggingface.co/t/new-free-kaggle-ai-workflow-full-video-tutorial/192678)：New Free Kaggle AI Workflow + Full Video Tutorial! I’ve been putting together another way to make powerful AI tools more accessible, even i… | — | rss | 论坛帖 | 国际 | 11-27 |
 | HF 论坛 | [Can Any Open-Weights Reasoning Model Pass IKIN ZipGate v2.2 Tier 4+? (Interacti…](https://discuss.huggingface.co/t/can-any-open-weights-reasoning-model-pass-ikin-zipgate-v2-2-tier-4-interactive-visualizer-auto-grader/192598)：Built a deterministic 60° triangular lattice spatial reasoning benchmark ( IKIN ZipGate v2.2 ) to test pure spatial working memory and gate… | — | rss | 论坛帖 | 国际 | 11-27 |
