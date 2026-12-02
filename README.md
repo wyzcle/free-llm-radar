@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-01 09:56 (UTC+8)** ｜ 有效条目：**151** ｜ 48h 内新增：**4** ｜ 来源：nejib1/Free-LLM(88)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(16)、rss(8)、linux.do(8)、openrouter(1)、official-pages(1)
+最后更新：**2026-12-02 10:16 (UTC+8)** ｜ 有效条目：**153** ｜ 48h 内新增：**4** ｜ 来源：nejib1/Free-LLM(88)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(16)、rss(10)、linux.do(8)、openrouter(1)、official-pages(1)
 
 ## 合规边界（先读这段）
 
@@ -111,9 +111,9 @@ _暂无条目_
 | Ollama Cloud | 2 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | OpenCode | /connect, or an environment variable per provider \| opencode.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | OpenCode Zen | 22 \| Registration \| 1M \| Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 13 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Particle AI: Particle-1 (free)、Google: Lyria 3 Pro Preview、Google: Lyria 3 Clip Preview、Baidu: ERNIE-5.5-Flash-Preview (free)、NVIDIA: Nemotron 3… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
+| [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 13 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Google: Lyria 3 Pro Preview、Google: Lyria 3 Clip Preview、Baidu: ERNIE-5.5-Flash-Preview (free)、ScaleDown: Toolcall (free)、NVIDIA: Nemotron 3.5 S… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
 | [OpenRouter](https://openrouter.ai/keys) | 17 free models (marked with :free suffix). OpenAI SDK-compatible.｜免费模型 7 个：google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
-| OpenRouter | 19 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| OpenRouter | 20 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OpenRouter Alternatives](https://free-llm.com/guides/openrouter-alternatives) | other aggregators worth trying | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
 | [OpenTyphoon (Typhoon API)](https://opentyphoon.ai) | No \| 5 requests/second, 200 RPM (text models); 20 RPM for OCR \| No daily cap published \| — \| Typhoon 2.5 30B A3B Instruct, Typhoon OCR 1.5 | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [OVH AI Endpoints](https://endpoints.ai.cloud.ovh.net/) | Registration \| 2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-you-go) \| Unspecified \| Beta Access \| GPT OSS 120B, BGE-M3 (embeddings), Whisper Large v3 Turbo… | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
@@ -182,10 +182,13 @@ _暂无条目_
 | [Voyage AI (embeddings & rerankers)](https://docs.voyageai.com/docs/pricing) | Registration \| First 200M tokens free per model (voyage-4 family, rerank-2.5); 50M on domain models \| One-time per account per model \| Voyage 4 Large, Voyage 4, Voyage 4 Lite, Voy… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 
 
-## 社区动态（16）
+## 社区动态（18）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
+| HF 论坛 | [Cuckoo v1 (Qwen3.5-9B): 4.45 GB data-free spherical 4-bit quant, zero 16-bit lo…](https://discuss.huggingface.co/t/cuckoo-v1-qwen3-5-9b-4-45-gb-data-free-spherical-4-bit-quant-zero-16-bit-loss-20-55-shorter/192917)：I converted Qwen/Qwen3.5-9B (17 GB in 16-bit) into a 4.45 GB model using data-free spherical 4-bit quantization (zero calibration texts) wi… | — | rss | 论坛帖 | 国际 | 12-02 🆕 |
+| HF 论坛 | [Hallucination relief on free public models: six failures, bare vs framed, $0](https://discuss.huggingface.co/t/hallucination-relief-on-free-public-models-six-failures-bare-vs-framed-0/192910)：Most of what gets called hallucination on a good model isn’t a knowledge gap. It’s a missing declaration: the answer never says whether it … | — | rss | 论坛帖 | 国际 | 12-02 🆕 |
+| HF 论坛 | [A tier-declaration check for hallucination - 25 items, and an open call to run …](https://discuss.huggingface.co/t/a-tier-declaration-check-for-hallucination-25-items-and-an-open-call-to-run-them/192909)：This is not a new benchmark and not a scoring rubric. It is one structural requirement, applied 25 times: An answer must declare which kind… | — | rss | 论坛帖 | 国际 | 12-02 🆕 |
 | HF 论坛 | [[Concept] Tiered Dynamic-Knowledge Cognitive AI (TDK-AI)](https://discuss.huggingface.co/t/concept-tiered-dynamic-knowledge-cognitive-ai-tdk-ai/192871)：Hi all, Below is a concept I had about how to achieve an evolving model and just the basis on how a model can improve its own knowledge, pr… | — | rss | 论坛帖 | 国际 | 11-30 🆕 |
 | HF 论坛 | [Freedream-1B-Instruct-V2 published](https://discuss.huggingface.co/t/freedream-1b-instruct-v2-published/192776)：Hello, my name is Digilidaahz, a grade 8 student in China, so I am now still training my Freedream-1B model since the release of V1. The mo… | — | rss | 论坛帖 | 国际 | 11-29 |
 | HF 论坛 | [Unifying <1 ms tabular scoring + TreeSHAP and frontier GPU LLM serving behind o…](https://discuss.huggingface.co/t/unifying-1-ms-tabular-scoring-treeshap-and-frontier-gpu-llm-serving-behind-one-zero-python-kubernetes-control-plane-smile-serve-engine-cluster/192738)：Most production AI stacks I run into split into three disconnected deployments: a Python microservice for tabular scoring and SHAP explanat… | — | rss | 论坛帖 | 国际 | 11-28 |
@@ -193,10 +196,9 @@ _暂无条目_
 | HF 论坛 | [Can Any Open-Weights Reasoning Model Pass IKIN ZipGate v2.2 Tier 4+? (Interacti…](https://discuss.huggingface.co/t/can-any-open-weights-reasoning-model-pass-ikin-zipgate-v2-2-tier-4-interactive-visualizer-auto-grader/192598)：Built a deterministic 60° triangular lattice spatial reasoning benchmark ( IKIN ZipGate v2.2 ) to test pure spatial working memory and gate… | — | rss | 论坛帖 | 国际 | 11-27 |
 | HF 论坛 | [Subject: CPU Basic Quota Limit – Unable to Restart Free Space](https://discuss.huggingface.co/t/subject-cpu-basic-quota-limit-unable-to-restart-free-space/192583)：Subject: CPU Basic Quota Limit – Unable to Restart Free Space Hello Hugging Face Support, I am completing the Hugging Face AI Agents Course… | — | rss | 论坛帖 | 国际 | 11-26 |
 | HF 论坛 | [Mixing a base model with its RLVR model gets back the diversity RL takes away (…](https://discuss.huggingface.co/t/mixing-a-base-model-with-its-rlvr-model-gets-back-the-diversity-rl-takes-away-training-free/192144)：RLVR-tuned reasoning models beat their base model at pass@1 but lose at large k: sample 128 times with a verifier and the base model solves… | — | rss | 论坛帖 | 国际 | 11-20 |
-| HF 论坛 | [MiniLab LLM — Free French course to understand how LLMs and Transformers work](https://discuss.huggingface.co/t/minilab-llm-free-french-course-to-understand-how-llms-and-transformers-work/191867)：Hi everyone! I’d like to share MiniLab LLM , a free educational project I’ve been building to help French-speaking developers and students … | — | rss | 论坛帖 | 国际 | 11-15 |
-| linux.do | [反重力暗改增加4倍额度消耗？被实锤后回“有意为之”直接关issue！](https://linux.do/t/topic/3265655) | — | linux.do | 论坛帖 | 国内 | 11-29 🆕 |
-| linux.do | [GPT Team 5席位教程，免费开五席位](https://linux.do/t/topic/3242161) | — | linux.do | 论坛帖 | 国内 | 11-29 🆕 |
-| linux.do | [【富可敌国】 Leaflow 回归，每个用户送1亿Token，最高可以得到4亿Token，蹬得多反的多，越蹬越多](https://linux.do/t/topic/3213459) | — | linux.do | 论坛帖 | 国内 | 11-29 🆕 |
+| linux.do | [反重力暗改增加4倍额度消耗？被实锤后回“有意为之”直接关issue！](https://linux.do/t/topic/3265655) | — | linux.do | 论坛帖 | 国内 | 11-29 |
+| linux.do | [GPT Team 5席位教程，免费开五席位](https://linux.do/t/topic/3242161) | — | linux.do | 论坛帖 | 国内 | 11-29 |
+| linux.do | [【富可敌国】 Leaflow 回归，每个用户送1亿Token，最高可以得到4亿Token，蹬得多反的多，越蹬越多](https://linux.do/t/topic/3213459) | — | linux.do | 论坛帖 | 国内 | 11-29 |
 | linux.do | [全新公益api站 无付费](https://linux.do/t/topic/3223919) | — | linux.do | 论坛帖 | 国内 | 11-23 |
 | linux.do | [免费GPU和服务器焚决，提示词直接给muse即可薅](https://linux.do/t/topic/3223815) | — | linux.do | 论坛帖 | 国内 | 11-23 |
 | linux.do | [【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存](https://linux.do/t/topic/3221885) | — | linux.do | 论坛帖 | 国内 | 11-23 |
