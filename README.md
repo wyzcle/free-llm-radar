@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-02 10:16 (UTC+8)** ｜ 有效条目：**153** ｜ 48h 内新增：**4** ｜ 来源：nejib1/Free-LLM(88)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(16)、rss(10)、linux.do(8)、openrouter(1)、official-pages(1)
+最后更新：**2026-12-03 15:08 (UTC+8)** ｜ 有效条目：**92** ｜ 48h 内新增：**4** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、nejib1/Free-LLM(26)、mnfst/awesome-free-llm-apis(16)、rss(11)、linux.do(8)、openrouter(1)、official-pages(1)
 
 ## 合规边界（先读这段）
 
@@ -29,24 +29,17 @@
 _暂无条目_
 
 
-## 永久免费层（107）
+## 永久免费层（70）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Agnes AI | 6 \| No \| 256K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [AI Horde (OpenAI-compatible front)](https://aihorde.net) | No \| Queue-based; anonymous requests have the lowest priority, registered users earn kudos for priority \| No fixed cap (volunteer capacity) \| — \| Gemma 4 E4B IT, Qwen3 4B, Llama 3… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [AIHubMix (free models)](https://aihubmix.com) | Registration \| 5 RPM per account on most *-free routes \| 100 requests/day and 1M tokens/day per account (500 RPD on some, e.g. glm-4.7-flash-free, coding-minimax-m3-free) \| Coding… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | Aion Labs | 4 \| No \| 128K \| Text, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [AnyAPI](https://anyapi.ai) | No \| Limited API calls on the Free plan (exact RPM not published) \| 100K ANY tokens per day, free models only \| See provider | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Api.Airforce](https://api.airforce/) | No \| 1 RPM \| 1,000 requests/day \| Free plan, $0/month \| GPT-OSS 20B, GLM-4.7 Flash, Essential AI RNJ 1, Kimi K2.7 Code | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-04 |
-| [Arli AI](https://www.arliai.com/pricing) | Registration \| 1 request at a time; max 12K context tokens \| Limited trial uses per model (about 5 requests per 2 days, per third-party list) \| — \| Qwen3.5 27B Derestricted | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [AxForge](https://console.axforge.ai/) | Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible.｜… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 11-18 |
-| [BazaarLink](https://bazaarlink.ai/free) | Registration \| 10 RPM (20 RPM with any credit), 2 concurrent requests \| 60 weighted units/day (120 with credit), resets 00:00 UTC \| Qwen3.7 Flash, Reflection Beam (free), Nemotron… | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-21 |
 | [BentoML](https://www.bentoml.com/) | Inference platform \| Deploy any AI/ML model anywhere, production-grade `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | [BentoML](https://www.bentoml.com/) | Inference platform \| Deploy any AI/ML model anywhere, production-grade `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
 | [Best Free LLM APIs in 2026](https://free-llm.com/guides/best-free-llm-apis-2026) | side-by-side comparison of top picks | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
 | [Best Free LLMs for Coding](https://free-llm.com/guides/best-free-llm-for-coding) | free coding models + Claude Code, Codex & Cursor setup | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
-| [Bytez](https://docs.bytez.com/model-api/docs/billing) | Registration \| 1 concurrent request (open models); 10 requests/second (closed models) \| $1 free credits, refreshed every 4 weeks \| See provider | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | Chutes.ai | 2 \| No \| 131K \| Text, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Claude Code | Needs the Anthropic Messages API: use a provider with a native Anthropic endpoint (OpenRouter, Z.AI, FreeInference, local Ollama), a LiteLLM proxy, or free-llm setup claude \| clau… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | [Claude Code for Free](https://free-llm.com/guides/claude-code-free) | run Claude Code on free models, step by step | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
@@ -56,15 +49,11 @@ _暂无条目_
 | Codex CLI | Add a provider to ~/.codex/config.toml with wire_api = "chat" \| codex.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | Cohere | 10 \| No \| 256K \| Text, Vision \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Cursor | Settings → Models → override the OpenAI base URL, add the model ID \| cursor.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
-| [Experiential Labs](https://www.experientiallabs.ai/pricing) | Card required \| 10 RPM and 250K TPM per free core model \| 1M input+output tokens/day shared across free core models, reset 00:00 UTC \| GPT-6 Luna, DeepSeek V4.1 Flash 1017, Clef F… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [Free LLM Fallback System](https://free-llm.com/guides/free-llm-fallback-system) | chain providers so you never hit a rate limit | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
-| [FreeInference](https://freeinference.org) | No \| Not published ("generous quota"; HTTP 429 when rate-limited) \| No published daily cap \| — \| GLM-5.3 Flash, DeepSeek V4 Flash, MiniMax M3, Qwen3.6 35B A3B | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [Gemini vs ChatGPT (Free Tier)](https://free-llm.com/guides/gemini-vs-chatgpt-free) | what you actually get for $0 | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
 | Glhf.chat | 2 \| No \| 131K \| Text \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [Gonka Broker](https://gonkabroker.com) | Phone verification \| Network limits (see docs.gonkabroker.com Limits & Quotas) \| Monthly free token grant after SMS verification (does not accumulate) \| GLM-5.3 Flash, DeepSeek V4… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | Gonka Broker | 4 \| No \| 400K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 10-24 |
 | [Gonka Broker](https://app.gonkabroker.com/signup) | Permanent free tier, no credit card required; phone verification required. ~1M tokens/month (shared, varies by model), resets monthly. Model lineup rotates with network governance… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 10-24 |
-| [Google AI Studio](https://aistudio.google.com/) | No \| Varies by model (per-model limits are now shown only inside AI Studio) \| Varies by model. Free: Gemini 3.x Flash / Flash-Lite and Gemini 2.5 Pro/Flash (2.5 redirect to 3.x on… | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
 | [Google Gemini](https://aistudio.google.com/app/apikey) | Free tier, no credit card. Free-tier prompts may be used by Google to improve products. Native API base URL: https://generativelanguage.googleapis.com/v1beta OpenAI-compatible bas… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | Google Gemini | 14 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [GPT4All](https://gpt4all.io/) | Desktop app \| CPU-only, no GPU required, open source (no release since Feb 2025) `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
@@ -72,38 +61,26 @@ _暂无条目_
 | Grok (xAI) | 2 \| Registration \| 131K \| Text \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [Groq](https://console.groq.com/keys) | Free tier, no credit card. Ultra-fast LPU inference.｜免费模型 3 个：openai/gpt-oss-120b、openai/gpt-oss-20b、qwen/qwen3.8-27b｜限速: 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | Groq | 9 \| No \| 131K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [Hetzner Inference API](https://experiments.hetzner.com/inference) | Card required \| 10 requests, 4M input / 100K output tokens per 60s (per API key) \| No daily cap published (free while the API is experimental); a Hetzner account with billing deta… | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
 | [How to Use OpenRouter](https://free-llm.com/guides/how-to-use-openrouter) | setup walkthrough with code | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
-| [IBM watsonx.ai (Lite plan)](https://www.ibm.com/products/watsonx-ai/pricing) | Card required \| About 2 requests/second (Lite) \| 300,000 tokens/month + 20 CUH/month \| Granite 4 H Small, Llama 3.3 70B Instruct, Llama 4 Maverick, GPT-OSS 120B | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [iFlytek Spark Lite](https://www.xfyun.cn/doc/spark/HTTP调用文档.html) | Phone verification \| Not published on the HTTP doc \| Not published (Lite is free) \| — \| Spark Lite | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Inferbase](https://inferbase.ai) | No \| 100 managed requests per day \| $0.50 of managed model usage per day; 5,000 requests per month \| GPT-OSS 120B, DeepSeek V4 Flash, Qwen3.6 27B, Gemma 4 31B IT | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [Jan.ai](https://jan.ai/) | Desktop app \| Privacy-focused, 100% offline ChatGPT alternative `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | Jan.ai | Desktop app \| Privacy-focused, 100% offline ChatGPT alternative `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [Kilo AI Gateway](https://kilo.ai/gateway) | No \| 200 requests/hour per IP on free models (anonymous use allowed) \| Default free models only \| Free plan, no expiry \| Nemotron 3.5 Lightning, Nemotron 3 Nano Omni Reasoning, Do… | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-04 |
 | [Kilo Code](https://app.kilo.ai/profile) | Free models with no credit card and no API key required. kilo-auto/free auto-router dynamically routes to models in the free pool.｜免费模型 7 个：nvidia/nemotron-3-ultra-550b-a55b:free、… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | Kilo Code | 18 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [Kiosapi.id](https://kiosapi.id/pricing) | Registration \| 5 requests/minute (free models) \| 50 requests/day per account shared across free models, reset 07:00 WIB \| GLM 4.7 Flash, Qwen3 30B, Gemma 4 26B, Llama 3.1 8B | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [KoboldCpp](https://github.com/LostRuins/koboldcpp) | Single executable \| Optimized for creative writing, GGUF `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | KoboldCpp | Single executable \| Optimized for creative writing, GGUF `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | C/C++ engine \| Runs any GGUF, minimal dependencies `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | llama.cpp | C/C++ engine \| Runs any GGUF, minimal dependencies `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [llamafile](https://github.com/mozilla-ai/llamafile) | Single executable \| Multi-platform, combines llama.cpp + Cosmopolitan Libc `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | [llamafile](https://github.com/mozilla-ai/llamafile) | Single executable \| Multi-platform, combines llama.cpp + Cosmopolitan Libc `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [LLM.kiwi](https://llm.kiwi/pricing) | Registration \| Baseline rate limits (figures not published) \| Not published \| — \| Auto router, MiniMax M3, Nemotron 3 Ultra, Nemotron 3 Super | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [LLM7.io](https://token.llm7.io) | API gateway whose turbo models answer with no key and no account. LLM7 no longer documents this free access or its limits, so it can end without notice.｜免费模型 2 个：gpt-oss:20b、codes… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | LLM7.io | 11 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [LM Studio](https://lmstudio.ai/) | Desktop GUI \| Any GGUF model, built-in model browser, offline `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | LM Studio | Desktop GUI \| Any GGUF model, built-in model browser, offline `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [Local LLMs with Ollama](https://free-llm.com/guides/local-llm-ollama-guide) | get started in under 5 minutes | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
-| [MegaNova AI](https://docs.meganova.ai/tiers) | No \| Tier 1 (free): 20-200 RPM \| Tier 1: 50-500 free-model requests/day (varies by model) \| Manta Pro 1.0, Manta Flash 1.0, Manta Mini 1.0, Mistral Small 3.2 24B | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Mistral (La Plateforme)](https://console.mistral.ai/) | Phone verification \| 1 request/second \| - \| Free \| Mistral Small, Mistral Large 4 (Preview), Codestral 2508, Ministral 3 8B | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
 | Mistral AI | 10 \| No \| 256K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [Mixlayer](https://docs.mixlayer.com/credits-and-limits) | Registration \| Per-organization, per-model RPM/TPM (values shown in console only) \| Not published \| — \| Qwen3.5 4B (free) | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Moark (Gitee AI)](https://moark.com/docs/FAQ) | Phone verification \| Not published \| 100 free calls/day per user (free experience access token) \| DeepSeek V4 Flash 0731, GLM 5.3 Flash, Qwen3.8 27B | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [ModelScope](https://modelscope.cn/my/myaccesstoken) | Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification.｜免费模型 3 个：Qwen/Qwen3.5-35B-A3B、Qwen/Qwen3.5-27B、+ API-Inference-enabled mo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国内 | 09-03 |
 | ModelScope | 33 \| Registration \| 1M \| Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [Monthly report: November 2026](https://free-llm.com/guides/free-llm-apis-november-2026-what-changed) | new free providers, shutdowns, model changes | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
-| [Nous Portal](https://portal.nousresearch.com) | Card required \| Standard rate limits (figures not published) \| Free models only (no monthly credit) \| Free tier: $0/month. A GitHub user reported (14 Sep 2026) that a payment meth… | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
 | [NVIDIA NIM](https://build.nvidia.com/explore/discover) | Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model.｜免费模型 2 个：nvidia/nemotron-3-ultra-550b-a55b、+ 92 more models | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | NVIDIA NIM | 82 \| Phone verification \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [Ollama](https://ollama.com/) | CLI + API \| 100+ models, GPU acceleration, OpenAI-compatible endpoint `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
@@ -111,35 +88,21 @@ _暂无条目_
 | Ollama Cloud | 2 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | OpenCode | /connect, or an environment variable per provider \| opencode.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | OpenCode Zen | 22 \| Registration \| 1M \| Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 13 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Google: Lyria 3 Pro Preview、Google: Lyria 3 Clip Preview、Baidu: ERNIE-5.5-Flash-Preview (free)、ScaleDown: Toolcall (free)、NVIDIA: Nemotron 3.5 S… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
+| [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 15 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Particle AI: Particle-1 (free)、Google: Lyria 3 Pro Preview、Google: Lyria 3 Clip Preview、Baidu: ERNIE-5.5-Flash-Preview (free)、ScaleDown: Toolcal… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
 | [OpenRouter](https://openrouter.ai/keys) | 17 free models (marked with :free suffix). OpenAI SDK-compatible.｜免费模型 7 个：google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
-| OpenRouter | 20 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| OpenRouter | 19 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OpenRouter Alternatives](https://free-llm.com/guides/openrouter-alternatives) | other aggregators worth trying | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
-| [OpenTyphoon (Typhoon API)](https://opentyphoon.ai) | No \| 5 requests/second, 200 RPM (text models); 20 RPM for OCR \| No daily cap published \| — \| Typhoon 2.5 30B A3B Instruct, Typhoon OCR 1.5 | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [OVH AI Endpoints](https://endpoints.ai.cloud.ovh.net/) | Registration \| 2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-you-go) \| Unspecified \| Beta Access \| GPT OSS 120B, BGE-M3 (embeddings), Whisper Large v3 Turbo… | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
 | [OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/) | Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.｜免费模型 9 个：Qwen3.5-397B-A17B、gpt-oss-120b、gpt-oss-20… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | OVHcloud AI Endpoints | 8 \| No \| 262K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Perch AI | 3 \| No \| 0 \| Text \| - | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 11-24 |
-| [Pollinations.ai](https://pollinations.ai) | No \| API key required (anonymous access removed); no card \| Free usage paid from Quest Pollen earned in the dashboard \| Free, no billing system \| GPT-OSS 20B, Mistral Large 3, Kim… | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Requesty](https://requesty.ai/) | No \| 20 RPM on free models (60 RPM for paying orgs) \| 200 requests/day (new orgs) / 1,000/day (paying orgs), shared across free models \| Gemma 4 31B IT, Ling 3.0 Tiny, Nemotron 3 … | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Routeway](https://routeway.ai/) | Registration \| 5 RPM on :free models \| 200 requests/day \| Starter plan free, shared queue \| DeepSeek V4.1 Flash (free), MiniMax M3.1 Flash (free), Muse Glimmer 30B | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-04 |
 | [Runcrate](https://www.runcrate.ai/dashboard/api-keys) | Free usage on five open models with a GitHub sign-in, no credit card required (the no-card free usage applies to GitHub sign-ins only; a Google sign-up needs a card on file). One … | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 11-24 |
-| [Sail Research](https://docs.sailresearch.com/pricing) | Card required \| Not published for Free plan (most relaxed on flex window) \| $5 free credits every month (payment method attached) \| Kimi K3, GLM 5.3, GLM 5.3 Flash, DeepSeek V4.1 … | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [SEA-LION API](https://docs.sea-lion.ai/guides/inferencing/api) | Registration \| 10 requests/minute per user (increase on request: sealion@aisingapore.org) \| Not published \| — \| Qwen SEA-LION v4.5 27B Instruct, Llama SEA-LION v3.5 70B Reasoning,… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [SenseNova (SenseTime)](https://www.sensenova.cn/token-plan) | Phone verification \| Not published \| Not published (\"限时放量\" during public beta) \| — \| SenseNova 6.8 Flash Lite | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [SiliconFlow](https://cloud.siliconflow.cn/account/ak) | Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid.｜免费模型 2 个：tencent/Hunyuan-MT-7B、XingChenAGI/Xing4.0… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国内 | 09-03 |
 | SiliconFlow | 2 \| No \| 0 \| Text \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [SimpleLLM](https://simplellm.eu/docs/) | Registration \| Account-specific (read via GET /v1/rate-limit) \| Free-model hourly/daily request and token allowances (values per account, not published) \| Llama 3.1 8B Free, Gemma… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 | [Text Generation WebUI](https://github.com/oobabooga/textgen) | Gradio UI \| Highly customizable, advanced local experimentation `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | [Text Generation WebUI](https://github.com/oobabooga/textgen) | Gradio UI \| Highly customizable, advanced local experimentation `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Token Harbor](https://tokenharbor.ai) | Registration \| 60 requests/min and 1,800/hour per account (100/min, 3,000/hour per IP) \| Free allowance, resets on a rolling 7-day period \| DeepSeek V4.1 Flash, MiMo V2.6 Flash, T… | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-14 |
 | [Ultimate Free LLM API Guide](https://free-llm.com/guides/ultimate-free-llm-api-guide) | the comprehensive deep-dive | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
-| [Vercel AI Gateway](https://vercel.com/ai-gateway) | Registration \| Lower per-model limits than the paid tier (429 on excess) \| $5/month \| Nemotron 3.5 Lightning (free), Llama 3.3 70B, MiniMax M3.1 Flash, GLM-4.7 Flash | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-04 |
 | [Z AI (Zhipu AI)](https://open.bigmodel.cn/usercenter/apikeys) | Permanent free models, no credit card required.｜免费模型 3 个：GLM-4.7-Flash、GLM-4.5-Flash (retirement announced)、GLM-4.6V-Flash｜限速: 1 concurrent request | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国内 | 09-03 |
 | Z AI (Zhipu AI) | 4 \| No \| 200K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [Z.AI (GLM)](https://z.ai/) | Registration \| ~1 request/second (Flash models) \| ~1,000 requests/day (Flash tier) \| Free tier ongoing, subject to change \| GLM-4.6V-Flash (vision), GLM-4.5-Flash, GLM-4.7-Flash | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Zhipu BigModel (China)](https://docs.bigmodel.cn/cn/guide/start/model-overview) | Phone verification \| Low concurrency on free Flash models (GLM-4.7-Flash reported at 1 concurrent request) \| Not published \| — \| GLM-4.7-Flash, GLM-4.5-Flash, GLM-4-Flash-250414, … | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Zro (MoonMath)](https://zro.moonmath.ai) | Registration \| Daily usage allowance (amount not published) \| Resets every day (Flash models only) \| GLM-5.3 Flash, DeepSeek V4.1 Flash | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 
 
 ## 每日赠送（2）
@@ -150,46 +113,22 @@ _暂无条目_
 | [Cloudflare Workers AI](https://dash.cloudflare.com/profile/api-tokens) | 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. Native API base URL: https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run Ope… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 
 
-## 新人额度 / 试用（26）
+## 新人额度 / 试用（1）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Cerebras](https://cerebras.ai/inference) | Card required \| $5 after adding a verified payment method (expires after 30 days) \| 30 days \| GPT OSS 120B, Qwen 3.8 27B | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Cerebrium](https://www.cerebrium.ai/) | Registration \| No sign-up credit shown on the pricing page (Hobby plan: free platform, compute billed per second) \| One-time \| See provider | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
 | [Cohere](https://dashboard.cohere.com/api-keys) | Free "Trial" API key, no credit card. 1,000 API calls/month. Non-commercial use only. Native API base URL: https://api.cohere.com/v2 OpenAI-compatible base URL: https://api.cohere… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
-| [Dahl Inference](https://inference.dahl.global/) | Registration \| — \| — \| GLM-5.3 Flash, MiniMax M2.7, DeepSeek V4 Flash 0731 | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-21 |
-| [Fireworks AI](https://fireworks.ai/) | Registration \| Free starter credit for new accounts (amount no longer stated by Fireworks; historically $1) \| One-time \| Nemotron 3.5 Lightning 30B A3B, MiniMax M3, GPT-OSS 120B, … | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Friendli AI](https://friendli.ai/) | Registration \| Trial credits at onboarding (amount not published) \| One-time \| GLM-5.1, Gemma 4 31B, GLM 5.2, GLM 5.3 Flash | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [GonkaRouter](https://gonkarouter.io) | No \| 1M free tokens for new users \| One-time \| GLM-5.3 Flash, DeepSeek V4 Flash, MiniMax M2.7 | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Google Vertex AI express mode (Gemini Enterprise Agent Platf](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/start/express-mode/overview) | Registration \| Free-tier quota access, no billing account \| Up to 90 days for new Google Cloud users \| Gemini 3.1 Pro Preview, Gemini 3 Flash Preview, Gemini 2.5 Pro, Gemini 2.5 F… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Grokified](https://grokified.com) | No \| $5 \| One-time \| Grok 4.7, grok-4.6, grok-4.3, grok-build-0.1 | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-04 |
-| [HPC-AI Model APIs](https://www.hpc-ai.com/model-apis) | Registration \| $2 free voucher on signup ($4 with an invite code, per third-party list) \| One-time \| Kimi K2.7 Code | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Hyperbolic](https://app.hyperbolic.xyz/) | Phone verification \| $1 after phone verification (Free Tier) \| One-time \| DeepSeek V4 Flash 0731, Qwen3.8 27B, MiMo V2.6 Flash, GLM-5.3 Flash | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Inception Labs](https://www.inceptionlabs.ai/) | No \| 100M tokens \| One-time (new accounts) \| Mercury 3, Mercury 2.5, Mercury 2 | — | nejib1/Free-LLM | 清单收录 | 国际 | 10-21 |
-| [IteraCompute](https://iteracompute.com/free/) | Registration \| 30M tokens/month on Qwen3.8-27B (promotion, no card) \| Until Nov 24, 2026 00:00 PT \| Qwen3.8 27B | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Jina AI (Embeddings / Reader API)](https://jina.ai/embeddings/) | No \| Free tokens on an auto-generated key (amount not stated on page) \| Keys do not expire \| Jina Embeddings v5 Text Small, Jina Embeddings v5 Text Nano, Jina Embeddings v5 Omni S… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [NovAI](https://aiapi-pro.com) | No \| $2 welcome credit, no card \| One-time \| GLM-4.7 Flash, GLM-4.6V Flash, GLM-4.1V Thinking Flash | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Novita AI](https://novita.ai/) | Registration \| No automatic sign-up credit; $10 per referral (both sides) \| One-time \| GLM 5.3, Kimi K3, DeepSeek V4.1 Flash, Qwen3.8 27B | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Qwen (Alibaba)](https://bailian.console.alibabacloud.com/) | Registration \| ~1M tokens per model, 90 days (Singapore; newer models only since Oct 29, 2026) \| One-time per model \| Qwen3.8 Flash, Qwen3.7 Plus, Qwen3.8 Max, Qwen3.7 Max | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Regolo.ai](https://regolo.ai) | No \| 30-day trial, 1M tokens/day, no card \| 30 days \| GPT-OSS 120B, Qwen3.8 27B, Gemma 4 31B, GLM-5.2 | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Replicate](https://replicate.com/) | Registration \| Limited free runs on select models \| One-time \| See provider | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Sarvam AI](https://www.sarvam.ai/api-pricing) | Phone verification \| INR 100 free credits on signup \| One-time; credits do not expire (per third-party list) \| Sarvam 105B, Sarvam 105B Conversations | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Scaleway Generative APIs](https://console.scaleway.com/generative-api/models) | Registration \| 1M tokens (+60 min audio transcription), all serverless models \| One-time \| GPT-OSS 120B, Whisper Large v3, Voxtral Small 24B, Holo2 30B A3B | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Tencent Cloud TokenHub](https://www.tencentcloud.com/act/pro/tokenhub) | Card required \| 1M free tokens per language model, once per account per model \| 90 days after claim (intl promo page; docs say 1 year); campaign ends 2026-12-31" - DeepSeek-V4-Pro… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Upstage](https://console.upstage.ai/) | Registration \| $10 sign-up credit (announced by Upstage; not shown on the pricing page, verify) \| 3 months \| See provider | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [Vectoree](https://vectoree.ai) | No \| $5 welcome credit after CLI login \| One-time \| Vectoree Auto (router) | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [VLM Run Gateway](https://docs.vlm.run/gateway/rate-limits) | No \| 100 free credits on sign-up (~$1, at $0.01/credit) \| One-time, then pay-as-you-go \| Qwen3.8 27B, Gemma 4 26B A4B IT, Qwen3.5 0.8B, DiffusionGemma 26B A4B | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
-| [Voyage AI (embeddings & rerankers)](https://docs.voyageai.com/docs/pricing) | Registration \| First 200M tokens free per model (voyage-4 family, rerank-2.5); 50M on domain models \| One-time per account per model \| Voyage 4 Large, Voyage 4, Voyage 4 Lite, Voy… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-05 |
 
 
-## 社区动态（18）
+## 社区动态（19）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
+| HF 论坛 | [Frontier labs sell tokens, and their coding agents are trained to grep. We grad…](https://discuss.huggingface.co/t/frontier-labs-sell-tokens-and-their-coding-agents-are-trained-to-grep-we-graded-251-greps-36-missed/192958)：Frontier labs sell tokens. Their coding agents find code with grep: in 49 Cursor transcripts we counted 3,294 greps and 2 semantic searches… | — | rss | 论坛帖 | 国际 | 12-03 🆕 |
 | HF 论坛 | [Cuckoo v1 (Qwen3.5-9B): 4.45 GB data-free spherical 4-bit quant, zero 16-bit lo…](https://discuss.huggingface.co/t/cuckoo-v1-qwen3-5-9b-4-45-gb-data-free-spherical-4-bit-quant-zero-16-bit-loss-20-55-shorter/192917)：I converted Qwen/Qwen3.5-9B (17 GB in 16-bit) into a 4.45 GB model using data-free spherical 4-bit quantization (zero calibration texts) wi… | — | rss | 论坛帖 | 国际 | 12-02 🆕 |
 | HF 论坛 | [Hallucination relief on free public models: six failures, bare vs framed, $0](https://discuss.huggingface.co/t/hallucination-relief-on-free-public-models-six-failures-bare-vs-framed-0/192910)：Most of what gets called hallucination on a good model isn’t a knowledge gap. It’s a missing declaration: the answer never says whether it … | — | rss | 论坛帖 | 国际 | 12-02 🆕 |
 | HF 论坛 | [A tier-declaration check for hallucination - 25 items, and an open call to run …](https://discuss.huggingface.co/t/a-tier-declaration-check-for-hallucination-25-items-and-an-open-call-to-run-them/192909)：This is not a new benchmark and not a scoring rubric. It is one structural requirement, applied 25 times: An answer must declare which kind… | — | rss | 论坛帖 | 国际 | 12-02 🆕 |
-| HF 论坛 | [[Concept] Tiered Dynamic-Knowledge Cognitive AI (TDK-AI)](https://discuss.huggingface.co/t/concept-tiered-dynamic-knowledge-cognitive-ai-tdk-ai/192871)：Hi all, Below is a concept I had about how to achieve an evolving model and just the basis on how a model can improve its own knowledge, pr… | — | rss | 论坛帖 | 国际 | 11-30 🆕 |
+| HF 论坛 | [[Concept] Tiered Dynamic-Knowledge Cognitive AI (TDK-AI)](https://discuss.huggingface.co/t/concept-tiered-dynamic-knowledge-cognitive-ai-tdk-ai/192871)：Hi all, Below is a concept I had about how to achieve an evolving model and just the basis on how a model can improve its own knowledge, pr… | — | rss | 论坛帖 | 国际 | 11-30 |
 | HF 论坛 | [Freedream-1B-Instruct-V2 published](https://discuss.huggingface.co/t/freedream-1b-instruct-v2-published/192776)：Hello, my name is Digilidaahz, a grade 8 student in China, so I am now still training my Freedream-1B model since the release of V1. The mo… | — | rss | 论坛帖 | 国际 | 11-29 |
 | HF 论坛 | [Unifying <1 ms tabular scoring + TreeSHAP and frontier GPU LLM serving behind o…](https://discuss.huggingface.co/t/unifying-1-ms-tabular-scoring-treeshap-and-frontier-gpu-llm-serving-behind-one-zero-python-kubernetes-control-plane-smile-serve-engine-cluster/192738)：Most production AI stacks I run into split into three disconnected deployments: a Python microservice for tabular scoring and SHAP explanat… | — | rss | 论坛帖 | 国际 | 11-28 |
 | HF 论坛 | [# 🚀 New Free Kaggle AI Workflow + Full Video Tutorial!](https://discuss.huggingface.co/t/new-free-kaggle-ai-workflow-full-video-tutorial/192678)：New Free Kaggle AI Workflow + Full Video Tutorial! I’ve been putting together another way to make powerful AI tools more accessible, even i… | — | rss | 论坛帖 | 国际 | 11-27 |
