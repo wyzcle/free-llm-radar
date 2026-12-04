@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-03 15:08 (UTC+8)** ｜ 有效条目：**92** ｜ 48h 内新增：**4** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、nejib1/Free-LLM(26)、mnfst/awesome-free-llm-apis(16)、rss(11)、linux.do(8)、openrouter(1)、official-pages(1)
+最后更新：**2026-12-04 15:53 (UTC+8)** ｜ 有效条目：**93** ｜ 48h 内新增：**2** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、nejib1/Free-LLM(26)、mnfst/awesome-free-llm-apis(16)、rss(12)、linux.do(8)、openrouter(1)、official-pages(1)
 
 ## 合规边界（先读这段）
 
@@ -90,7 +90,7 @@ _暂无条目_
 | OpenCode Zen | 22 \| Registration \| 1M \| Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 15 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Particle AI: Particle-1 (free)、Google: Lyria 3 Pro Preview、Google: Lyria 3 Clip Preview、Baidu: ERNIE-5.5-Flash-Preview (free)、ScaleDown: Toolcal… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
 | [OpenRouter](https://openrouter.ai/keys) | 17 free models (marked with :free suffix). OpenAI SDK-compatible.｜免费模型 7 个：google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
-| OpenRouter | 19 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| OpenRouter | 22 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OpenRouter Alternatives](https://free-llm.com/guides/openrouter-alternatives) | other aggregators worth trying | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
 | [OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/) | Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.｜免费模型 9 个：Qwen3.5-397B-A17B、gpt-oss-120b、gpt-oss-20… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | OVHcloud AI Endpoints | 8 \| No \| 262K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
@@ -120,14 +120,15 @@ _暂无条目_
 | [Cohere](https://dashboard.cohere.com/api-keys) | Free "Trial" API key, no credit card. 1,000 API calls/month. Non-commercial use only. Native API base URL: https://api.cohere.com/v2 OpenAI-compatible base URL: https://api.cohere… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 
 
-## 社区动态（19）
+## 社区动态（20）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
+| HF 论坛 | [Stepwise ML: 118 free interactive lessons where you can watch ML concepts move](https://discuss.huggingface.co/t/stepwise-ml-118-free-interactive-lessons-where-you-can-watch-ml-concepts-move/193054)：I built Stepwise ML: 118 free, interactive lessons that explain ML concepts with diagrams you can change and watch, from gradient descent a… | — | rss | 论坛帖 | 国际 | 12-04 🆕 |
 | HF 论坛 | [Frontier labs sell tokens, and their coding agents are trained to grep. We grad…](https://discuss.huggingface.co/t/frontier-labs-sell-tokens-and-their-coding-agents-are-trained-to-grep-we-graded-251-greps-36-missed/192958)：Frontier labs sell tokens. Their coding agents find code with grep: in 49 Cursor transcripts we counted 3,294 greps and 2 semantic searches… | — | rss | 论坛帖 | 国际 | 12-03 🆕 |
-| HF 论坛 | [Cuckoo v1 (Qwen3.5-9B): 4.45 GB data-free spherical 4-bit quant, zero 16-bit lo…](https://discuss.huggingface.co/t/cuckoo-v1-qwen3-5-9b-4-45-gb-data-free-spherical-4-bit-quant-zero-16-bit-loss-20-55-shorter/192917)：I converted Qwen/Qwen3.5-9B (17 GB in 16-bit) into a 4.45 GB model using data-free spherical 4-bit quantization (zero calibration texts) wi… | — | rss | 论坛帖 | 国际 | 12-02 🆕 |
-| HF 论坛 | [Hallucination relief on free public models: six failures, bare vs framed, $0](https://discuss.huggingface.co/t/hallucination-relief-on-free-public-models-six-failures-bare-vs-framed-0/192910)：Most of what gets called hallucination on a good model isn’t a knowledge gap. It’s a missing declaration: the answer never says whether it … | — | rss | 论坛帖 | 国际 | 12-02 🆕 |
-| HF 论坛 | [A tier-declaration check for hallucination - 25 items, and an open call to run …](https://discuss.huggingface.co/t/a-tier-declaration-check-for-hallucination-25-items-and-an-open-call-to-run-them/192909)：This is not a new benchmark and not a scoring rubric. It is one structural requirement, applied 25 times: An answer must declare which kind… | — | rss | 论坛帖 | 国际 | 12-02 🆕 |
+| HF 论坛 | [Cuckoo v1 (Qwen3.5-9B): 4.45 GB data-free spherical 4-bit quant, zero 16-bit lo…](https://discuss.huggingface.co/t/cuckoo-v1-qwen3-5-9b-4-45-gb-data-free-spherical-4-bit-quant-zero-16-bit-loss-20-55-shorter/192917)：I converted Qwen/Qwen3.5-9B (17 GB in 16-bit) into a 4.45 GB model using data-free spherical 4-bit quantization (zero calibration texts) wi… | — | rss | 论坛帖 | 国际 | 12-02 |
+| HF 论坛 | [Hallucination relief on free public models: six failures, bare vs framed, $0](https://discuss.huggingface.co/t/hallucination-relief-on-free-public-models-six-failures-bare-vs-framed-0/192910)：Most of what gets called hallucination on a good model isn’t a knowledge gap. It’s a missing declaration: the answer never says whether it … | — | rss | 论坛帖 | 国际 | 12-02 |
+| HF 论坛 | [A tier-declaration check for hallucination - 25 items, and an open call to run …](https://discuss.huggingface.co/t/a-tier-declaration-check-for-hallucination-25-items-and-an-open-call-to-run-them/192909)：This is not a new benchmark and not a scoring rubric. It is one structural requirement, applied 25 times: An answer must declare which kind… | — | rss | 论坛帖 | 国际 | 12-02 |
 | HF 论坛 | [[Concept] Tiered Dynamic-Knowledge Cognitive AI (TDK-AI)](https://discuss.huggingface.co/t/concept-tiered-dynamic-knowledge-cognitive-ai-tdk-ai/192871)：Hi all, Below is a concept I had about how to achieve an evolving model and just the basis on how a model can improve its own knowledge, pr… | — | rss | 论坛帖 | 国际 | 11-30 |
 | HF 论坛 | [Freedream-1B-Instruct-V2 published](https://discuss.huggingface.co/t/freedream-1b-instruct-v2-published/192776)：Hello, my name is Digilidaahz, a grade 8 student in China, so I am now still training my Freedream-1B model since the release of V1. The mo… | — | rss | 论坛帖 | 国际 | 11-29 |
 | HF 论坛 | [Unifying <1 ms tabular scoring + TreeSHAP and frontier GPU LLM serving behind o…](https://discuss.huggingface.co/t/unifying-1-ms-tabular-scoring-treeshap-and-frontier-gpu-llm-serving-behind-one-zero-python-kubernetes-control-plane-smile-serve-engine-cluster/192738)：Most production AI stacks I run into split into three disconnected deployments: a Python microservice for tabular scoring and SHAP explanat… | — | rss | 论坛帖 | 国际 | 11-28 |
