@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-04 15:53 (UTC+8)** ｜ 有效条目：**93** ｜ 48h 内新增：**2** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、nejib1/Free-LLM(26)、mnfst/awesome-free-llm-apis(16)、rss(12)、linux.do(8)、openrouter(1)、official-pages(1)
+最后更新：**2026-12-05 04:46 (UTC+8)** ｜ 有效条目：**94** ｜ 48h 内新增：**3** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、nejib1/Free-LLM(27)、mnfst/awesome-free-llm-apis(16)、rss(12)、linux.do(8)、openrouter(1)、official-pages(1)
 
 ## 合规边界（先读这段）
 
@@ -29,7 +29,7 @@
 _暂无条目_
 
 
-## 永久免费层（70）
+## 永久免费层（71）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -83,6 +83,7 @@ _暂无条目_
 | [Monthly report: November 2026](https://free-llm.com/guides/free-llm-apis-november-2026-what-changed) | new free providers, shutdowns, model changes | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
 | [NVIDIA NIM](https://build.nvidia.com/explore/discover) | Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model.｜免费模型 2 个：nvidia/nemotron-3-ultra-550b-a55b、+ 92 more models | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | NVIDIA NIM | 82 \| Phone verification \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Desktop app \| Chat, image generation and file search on local GGUF models, OpenAI-compatible local API, AGPL-3.0 core `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 12-05 🆕 |
 | [Ollama](https://ollama.com/) | CLI + API \| 100+ models, GPU acceleration, OpenAI-compatible endpoint `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | Ollama | CLI + API \| 100+ models, GPU acceleration, OpenAI-compatible endpoint `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Ollama Cloud | 2 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
