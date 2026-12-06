@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-06 15:27 (UTC+8)** ｜ 有效条目：**93** ｜ 48h 内新增：**2** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、nejib1/Free-LLM(27)、mnfst/awesome-free-llm-apis(16)、rss(11)、linux.do(8)、openrouter(1)、official-pages(1)
+最后更新：**2026-12-07 04:27 (UTC+8)** ｜ 有效条目：**89** ｜ 48h 内新增：**2** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、nejib1/Free-LLM(27)、mnfst/awesome-free-llm-apis(17)、rss(11)、linux.do(3)、openrouter(1)、official-pages(1)
 
 ## 合规边界（先读这段）
 
@@ -29,7 +29,7 @@
 _暂无条目_
 
 
-## 永久免费层（71）
+## 永久免费层（72）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -62,6 +62,7 @@ _暂无条目_
 | [Groq](https://go.manifest.build/groq) | Free tier, no credit card. Ultra-fast LPU inference.｜免费模型 3 个：openai/gpt-oss-120b、openai/gpt-oss-20b、qwen/qwen3.8-27b｜限速: 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | Groq | 9 \| No \| 131K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [How to Use OpenRouter](https://free-llm.com/guides/how-to-use-openrouter) | setup walkthrough with code | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
+| [Inpherio](https://go.manifest.build/inpherio) | Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 12-07 🆕 |
 | [Jan.ai](https://jan.ai/) | Desktop app \| Privacy-focused, 100% offline ChatGPT alternative `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | Jan.ai | Desktop app \| Privacy-focused, 100% offline ChatGPT alternative `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [Kilo Code](https://go.manifest.build/kilo-code) | Free models with no credit card and no API key required. kilo-auto/free auto-router dynamically routes to models in the free pool.｜免费模型 7 个：nvidia/nemotron-3-ultra-550b-a55b:free、… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
@@ -72,7 +73,7 @@ _暂无条目_
 | llama.cpp | C/C++ engine \| Runs any GGUF, minimal dependencies `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [llamafile](https://github.com/mozilla-ai/llamafile) | Single executable \| Multi-platform, combines llama.cpp + Cosmopolitan Libc `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | [llamafile](https://github.com/mozilla-ai/llamafile) | Single executable \| Multi-platform, combines llama.cpp + Cosmopolitan Libc `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
-| [LLM7.io](https://go.manifest.build/llm7-io) | API gateway whose turbo models answer with no key and no account. LLM7 no longer documents this free access or its limits, so it can end without notice.｜免费模型 2 个：gpt-oss:20b、codes… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
+| [LLM7.io](https://go.manifest.build/llm7-io) | API gateway whose turbo models answer with no key and no account. LLM7 no longer documents this free access or its limits, so it can end without notice.｜免费模型 1 个：gpt-oss:20b | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | LLM7.io | 11 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [LM Studio](https://lmstudio.ai/) | Desktop GUI \| Any GGUF model, built-in model browser, offline `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | LM Studio | Desktop GUI \| Any GGUF model, built-in model browser, offline `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
@@ -88,16 +89,16 @@ _暂无条目_
 | Ollama | CLI + API \| 100+ models, GPU acceleration, OpenAI-compatible endpoint `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Ollama Cloud | 2 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | OpenCode | /connect, or an environment variable per provider \| opencode.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
-| OpenCode Zen | 22 \| Registration \| 1M \| Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| OpenCode Zen | 18 \| Registration \| 4M \| Text, Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 16 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Tinsel Alpha、Particle AI: Particle-1 (free)、Google: Lyria 3 Pro Preview、Google: Lyria 3 Clip Preview、Baidu: ERNIE-5.5-Flash-Preview (free)、Scale… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
-| [OpenRouter](https://go.manifest.build/openrouter) | 17 free models (marked with :free suffix). OpenAI SDK-compatible.｜免费模型 7 个：google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
+| [OpenRouter](https://go.manifest.build/openrouter) | 17 free models (marked with :free suffix). OpenAI SDK-compatible.｜免费模型 6 个：google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | OpenRouter | 23 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OpenRouter Alternatives](https://free-llm.com/guides/openrouter-alternatives) | other aggregators worth trying | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-23 |
 | [OVHcloud AI Endpoints](https://go.manifest.build/ovhcloud-ai-endpoints) | Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.｜免费模型 9 个：Qwen3.5-397B-A17B、gpt-oss-120b、gpt-oss-20… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | OVHcloud AI Endpoints | 8 \| No \| 262K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Perch AI | 3 \| No \| 0 \| Text \| - | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 11-24 |
 | [Runcrate](https://go.manifest.build/runcrate) | Free usage on five open models with a GitHub sign-in, no credit card required (the no-card free usage applies to GitHub sign-ins only; a Google sign-up needs a card on file). One … | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 11-24 |
-| [SiliconFlow](https://go.manifest.build/siliconflow) | Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid.｜免费模型 2 个：tencent/Hunyuan-MT-7B、XingChenAGI/Xing4.0… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国内 | 09-03 |
+| [SiliconFlow](https://go.manifest.build/siliconflow) | Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid.｜免费模型 1 个：tencent/Hunyuan-MT-7B | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国内 | 09-03 |
 | SiliconFlow | 2 \| No \| 0 \| Text \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [Text Generation WebUI](https://github.com/oobabooga/textgen) | Gradio UI \| Highly customizable, advanced local experimentation `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | [Text Generation WebUI](https://github.com/oobabooga/textgen) | Gradio UI \| Highly customizable, advanced local experimentation `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 09-03 |
@@ -121,11 +122,11 @@ _暂无条目_
 | [Cohere](https://go.manifest.build/cohere) | Free "Trial" API key, no credit card. 1,000 API calls/month. Non-commercial use only. Native API base URL: https://api.cohere.com/v2 OpenAI-compatible base URL: https://api.cohere… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 
 
-## 社区动态（19）
+## 社区动态（14）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
-| HF 论坛 | [Stepwise ML: 118 free interactive lessons where you can watch ML concepts move](https://discuss.huggingface.co/t/stepwise-ml-118-free-interactive-lessons-where-you-can-watch-ml-concepts-move/193054)：I built Stepwise ML: 118 free, interactive lessons that explain ML concepts with diagrams you can change and watch, from gradient descent a… | — | rss | 论坛帖 | 国际 | 12-04 🆕 |
+| HF 论坛 | [Stepwise ML: 118 free interactive lessons where you can watch ML concepts move](https://discuss.huggingface.co/t/stepwise-ml-118-free-interactive-lessons-where-you-can-watch-ml-concepts-move/193054)：I built Stepwise ML: 118 free, interactive lessons that explain ML concepts with diagrams you can change and watch, from gradient descent a… | — | rss | 论坛帖 | 国际 | 12-04 |
 | HF 论坛 | [Frontier labs sell tokens, and their coding agents are trained to grep. We grad…](https://discuss.huggingface.co/t/frontier-labs-sell-tokens-and-their-coding-agents-are-trained-to-grep-we-graded-251-greps-36-missed/192958)：Frontier labs sell tokens. Their coding agents find code with grep: in 49 Cursor transcripts we counted 3,294 greps and 2 semantic searches… | — | rss | 论坛帖 | 国际 | 12-03 |
 | HF 论坛 | [Cuckoo v1 (Qwen3.5-9B): 4.45 GB data-free spherical 4-bit quant, zero 16-bit lo…](https://discuss.huggingface.co/t/cuckoo-v1-qwen3-5-9b-4-45-gb-data-free-spherical-4-bit-quant-zero-16-bit-loss-20-55-shorter/192917)：I converted Qwen/Qwen3.5-9B (17 GB in 16-bit) into a 4.45 GB model using data-free spherical 4-bit quantization (zero calibration texts) wi… | — | rss | 论坛帖 | 国际 | 12-02 |
 | HF 论坛 | [Hallucination relief on free public models: six failures, bare vs framed, $0](https://discuss.huggingface.co/t/hallucination-relief-on-free-public-models-six-failures-bare-vs-framed-0/192910)：Most of what gets called hallucination on a good model isn’t a knowledge gap. It’s a missing declaration: the answer never says whether it … | — | rss | 论坛帖 | 国际 | 12-02 |
@@ -139,11 +140,6 @@ _暂无条目_
 | linux.do | [反重力暗改增加4倍额度消耗？被实锤后回“有意为之”直接关issue！](https://linux.do/t/topic/3265655) | — | linux.do | 论坛帖 | 国内 | 11-29 |
 | linux.do | [GPT Team 5席位教程，免费开五席位](https://linux.do/t/topic/3242161) | — | linux.do | 论坛帖 | 国内 | 11-29 |
 | linux.do | [【富可敌国】 Leaflow 回归，每个用户送1亿Token，最高可以得到4亿Token，蹬得多反的多，越蹬越多](https://linux.do/t/topic/3213459) | — | linux.do | 论坛帖 | 国内 | 11-29 |
-| linux.do | [全新公益api站 无付费](https://linux.do/t/topic/3223919) | — | linux.do | 论坛帖 | 国内 | 11-23 |
-| linux.do | [免费GPU和服务器焚决，提示词直接给muse即可薅](https://linux.do/t/topic/3223815) | — | linux.do | 论坛帖 | 国内 | 11-23 |
-| linux.do | [【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存](https://linux.do/t/topic/3221885) | — | linux.do | 论坛帖 | 国内 | 11-23 |
-| linux.do | [[失效]Cursor + Grok Bot 可以免费白嫖一个月](https://linux.do/t/topic/3221107) | — | linux.do | 论坛帖 | 国内 | 11-23 |
-| linux.do | [Google AI Pro 又有免费领取渠道了](https://linux.do/t/topic/3220938) | — | linux.do | 论坛帖 | 国内 | 11-23 |
 
 
 ---
