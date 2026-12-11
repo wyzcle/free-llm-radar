@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-10 22:25 (UTC+8)** ｜ 有效条目：**80** ｜ 48h 内新增：**3** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(17)、rss(14)、nejib1/Free-LLM(14)、linux.do(3)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-11 17:13 (UTC+8)** ｜ 有效条目：**82** ｜ 48h 内新增：**4** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(18)、rss(15)、nejib1/Free-LLM(14)、linux.do(3)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -73,16 +73,16 @@ _暂无条目_
 | [ModelScope](https://go.manifest.build/modelscope) | Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification.｜免费模型 3 个：Qwen/Qwen3.5-35B-A3B、Qwen/Qwen3.5-27B、+ API-Inference-enabled mo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国内 | 09-03 |
 | ModelScope | 33 \| Registration \| 1M \| Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [NVIDIA NIM](https://go.manifest.build/nvidia-nim) | Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model.｜免费模型 2 个：nvidia/nemotron-3-ultra-550b-a55b、+ 92 more models | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
-| NVIDIA NIM | 83 \| Phone verification \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| NVIDIA NIM | 84 \| Phone verification \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Desktop app \| Chat, image generation and file search on local GGUF models, OpenAI-compatible local API, AGPL-3.0 core `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 12-05 |
 | [Ollama](https://ollama.com/) | CLI + API \| 100+ models, GPU acceleration, OpenAI-compatible endpoint `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | Ollama | CLI + API \| 100+ models, GPU acceleration, OpenAI-compatible endpoint `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Ollama Cloud | 2 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | OpenCode | /connect, or an environment variable per provider \| opencode.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
-| OpenCode Zen | 19 \| Registration \| 4M \| Text, Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| OpenCode Zen | 20 \| Registration \| 4M \| Text, Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 14 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Meta: Muse Ember 1.1 (free)、Google: Lyria 3 Pro Preview、Google: Lyria 3 Clip Preview、ScaleDown: Toolcall (free)、NVIDIA: Nemotron 3.5 Super VL (f… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
 | [OpenRouter](https://go.manifest.build/openrouter) | 17 free models (marked with :free suffix). OpenAI SDK-compatible.｜免费模型 6 个：google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
-| OpenRouter | 23 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| OpenRouter | 22 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OVHcloud AI Endpoints](https://go.manifest.build/ovhcloud-ai-endpoints) | Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.｜免费模型 9 个：Qwen3.5-397B-A17B、gpt-oss-120b、gpt-oss-20… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | OVHcloud AI Endpoints | 8 \| No \| 262K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Perch AI | 3 \| No \| 0 \| Text \| - | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 11-24 |
@@ -94,12 +94,13 @@ _暂无条目_
 | Z AI (Zhipu AI) | 4 \| No \| 200K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 
 
-## 每日赠送（2）
+## 每日赠送（3）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Aion Labs](https://go.manifest.build/aion-labs) | Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.｜免费模型 4 个：aion-labs/ai… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | [Cloudflare Workers AI](https://go.manifest.build/cloudflare-workers-ai) | 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. Native API base URL: https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run Ope… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
+| [Vaaya](https://go.manifest.build/vaaya) | Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old.｜免费模型 4 个：openai/gpt-oss-… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 12-11 🆕 |
 
 
 ## 新人额度 / 试用（2）
@@ -110,12 +111,13 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 🆕 |
 
 
-## 社区动态（17）
+## 社区动态（18）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
+| HF 论坛 | [Agent Eval Harness Lite — free 10-case deterministic-first LLM agent eval kit](https://discuss.huggingface.co/t/agent-eval-harness-lite-free-10-case-deterministic-first-llm-agent-eval-kit/193455)：I built a small, deterministic-first evaluation harness for LLM agents and just published the Lite dataset on the Hub. Lite is 10 labelled … | — | rss | 论坛帖 | 国际 | 12-11 🆕 |
 | HF 论坛 | [Free dataset: 600 U.S. federal court rulings paired with the original complaints](https://discuss.huggingface.co/t/free-dataset-600-u-s-federal-court-rulings-paired-with-the-original-complaints/193383)：I built a dataset to evaluate if AI models can forecast how a judge will rule on a lawsuit just from the complaint text submitted. This is … | — | rss | 论坛帖 | 国际 | 12-10 🆕 |
-| HF 论坛 | [Free tool that finds dirty rows in datasets](https://discuss.huggingface.co/t/free-tool-that-finds-dirty-rows-in-datasets/193330)：I built a tool that checks tabular datasets for errors that basic checks miss. Example: in a public jobs dataset, one Autodesk vacancy had … | — | rss | 论坛帖 | 国际 | 12-09 🆕 |
+| HF 论坛 | [Free tool that finds dirty rows in datasets](https://discuss.huggingface.co/t/free-tool-that-finds-dirty-rows-in-datasets/193330)：I built a tool that checks tabular datasets for errors that basic checks miss. Example: in a public jobs dataset, one Autodesk vacancy had … | — | rss | 论坛帖 | 国际 | 12-09 |
 | HF 论坛 | [Cuckoo v2: Data-Free 4-Bit SPH Quant of Qwen3.8-27B with ≈16-Bit Accuracy, 2-4x…](https://discuss.huggingface.co/t/cuckoo-v2-data-free-4-bit-sph-quant-of-qwen3-8-27b-with-16-bit-accuracy-2-4x-faster-than-bonsai-2-5-at-64-128k/193303)：Following the 9B Cuckoo v1 release, the next goal was to compress the hybrid reasoning model Qwen/Qwen3.8-27B without post-training or exte… | — | rss | 论坛帖 | 国际 | 12-08 |
 | HF 论坛 | [Stepwise ML: 118 free interactive lessons where you can watch ML concepts move](https://discuss.huggingface.co/t/stepwise-ml-118-free-interactive-lessons-where-you-can-watch-ml-concepts-move/193054)：I built Stepwise ML: 118 free, interactive lessons that explain ML concepts with diagrams you can change and watch, from gradient descent a… | — | rss | 论坛帖 | 国际 | 12-04 |
 | HF 论坛 | [Frontier labs sell tokens, and their coding agents are trained to grep. We grad…](https://discuss.huggingface.co/t/frontier-labs-sell-tokens-and-their-coding-agents-are-trained-to-grep-we-graded-251-greps-36-missed/192958)：Frontier labs sell tokens. Their coding agents find code with grep: in 49 Cursor transcripts we counted 3,294 greps and 2 semantic searches… | — | rss | 论坛帖 | 国际 | 12-03 |
