@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-16 13:55 (UTC+8)** ｜ 有效条目：**70** ｜ 48h 内新增：**0** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(18)、nejib1/Free-LLM(14)、rss(6)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-17 01:10 (UTC+8)** ｜ 有效条目：**70** ｜ 48h 内新增：**0** ｜ 来源：open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(18)、nejib1/Free-LLM(14)、rss(6)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -41,7 +41,7 @@ _暂无条目_
 | Claude Code | Needs the Anthropic Messages API: use a provider with a native Anthropic endpoint (OpenRouter, Z.AI, FreeInference, local Ollama), a LiteLLM proxy, or free-llm setup claude \| clau… | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | Cline | 2 \| Registration \| 0 \| Text, Vision \| - | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/) | 2457 neurons per M input tokens ｜ 18252 neurons per M output tokens ｜ 4625 neurons per M input tokens ｜ 30475 neurons per M output tokens ｜ 4119 neurons per M input tokens ｜ 34868… | 以官方页面说明为准 | official-pages | 官方 | 国际 | 09-03 |
-| Cloudflare Workers AI | 24 \| No \| 256K \| Text, Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| Cloudflare Workers AI | 25 \| No \| 256K \| Text, Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Codex CLI | Add a provider to ~/.codex/config.toml with wire_api = "chat" \| codex.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | Cohere | 10 \| No \| 256K \| Text, Vision \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Cursor | Settings → Models → override the OpenAI base URL, add the model ID \| cursor.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
@@ -73,16 +73,16 @@ _暂无条目_
 | [ModelScope](https://go.manifest.build/modelscope) | Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification.｜免费模型 3 个：Qwen/Qwen3.5-35B-A3B、Qwen/Qwen3.5-27B、+ API-Inference-enabled mo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国内 | 09-03 |
 | ModelScope | 33 \| Registration \| 1M \| Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [NVIDIA NIM](https://go.manifest.build/nvidia-nim) | Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model.｜免费模型 2 个：nvidia/nemotron-3-ultra-550b-a55b、+ 92 more models | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
-| NVIDIA NIM | 84 \| Phone verification \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| NVIDIA NIM | 85 \| Phone verification \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Desktop app \| Chat, image generation and file search on local GGUF models, OpenAI-compatible local API, AGPL-3.0 core `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 12-05 |
 | [Ollama](https://ollama.com/) | CLI + API \| 100+ models, GPU acceleration, OpenAI-compatible endpoint `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | Ollama | CLI + API \| 100+ models, GPU acceleration, OpenAI-compatible endpoint `self-host` | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Ollama Cloud | 2 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | OpenCode | /connect, or an environment variable per provider \| opencode.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | OpenCode Zen | 20 \| Registration \| 4M \| Text, Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 18 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Google: Lyria 4、Meta: Muse Ember 1.1 (free)、Z.ai: GLM Latest (free)、Z.ai: GLM 5.3 (free)、Google: Lyria 3 Pro Preview、Google: Lyria 3 Clip Previe… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
+| [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 17 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Google: Lyria 4、Z.ai: GLM Latest (free)、Z.ai: GLM 5.3 (free)、Google: Lyria 3 Pro Preview、Google: Lyria 3 Clip Preview、ScaleDown: Toolcall (free)… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
 | [OpenRouter](https://go.manifest.build/openrouter) | 17 free models (marked with :free suffix). OpenAI SDK-compatible.｜免费模型 6 个：google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
-| OpenRouter | 24 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| OpenRouter | 25 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OVHcloud AI Endpoints](https://go.manifest.build/ovhcloud-ai-endpoints) | Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.｜免费模型 9 个：Qwen3.5-397B-A17B、gpt-oss-120b、gpt-oss-20… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | OVHcloud AI Endpoints | 8 \| No \| 262K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Perch AI | 3 \| No \| 0 \| Text \| - | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 11-24 |
