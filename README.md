@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-19 13:04 (UTC+8)** ｜ 有效条目：**148** ｜ 48h 内新增：**79** ｜ 来源：linux.do(78)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(5)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-19 19:58 (UTC+8)** ｜ 有效条目：**161** ｜ 48h 内新增：**93** ｜ 来源：linux.do(92)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(4)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -82,7 +82,7 @@ _暂无条目_
 | OpenCode Zen | 20 \| Registration \| 4M \| Text, Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 18 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Prime Intellect: INTELLECT-4 (free)、Google: Lyria 4、Z.ai: GLM Latest (free)、Z.ai: GLM 5.3 (free)、Google: Lyria 3 Pro Preview、Google: Lyria 3 Cli… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
 | [OpenRouter](https://go.manifest.build/openrouter) | 17 free models (marked with :free suffix). OpenAI SDK-compatible.｜免费模型 6 个：google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
-| OpenRouter | 25 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
+| OpenRouter | 26 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OVHcloud AI Endpoints](https://go.manifest.build/ovhcloud-ai-endpoints) | Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.｜免费模型 9 个：Qwen3.5-397B-A17B、gpt-oss-120b、gpt-oss-20… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | OVHcloud AI Endpoints | 8 \| No \| 262K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Perch AI | 3 \| No \| 0 \| Text \| - | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 11-24 |
@@ -112,7 +112,7 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 |
 
 
-## 社区动态（83）
+## 社区动态（96）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -120,7 +120,20 @@ _暂无条目_
 | HF 论坛 | [Free dataset: 600 U.S. federal court rulings paired with the original complaints](https://discuss.huggingface.co/t/free-dataset-600-u-s-federal-court-rulings-paired-with-the-original-complaints/193383)：I built a dataset to evaluate if AI models can forecast how a judge will rule on a lawsuit just from the complaint text submitted. This is … | — | rss | 论坛帖 | 国际 | 12-10 |
 | HF 论坛 | [Free tool that finds dirty rows in datasets](https://discuss.huggingface.co/t/free-tool-that-finds-dirty-rows-in-datasets/193330)：I built a tool that checks tabular datasets for errors that basic checks miss. Example: in a public jobs dataset, one Autodesk vacancy had … | — | rss | 论坛帖 | 国际 | 12-09 |
 | HF 论坛 | [Cuckoo v2: Data-Free 4-Bit SPH Quant of Qwen3.8-27B with ≈16-Bit Accuracy, 2-4x…](https://discuss.huggingface.co/t/cuckoo-v2-data-free-4-bit-sph-quant-of-qwen3-8-27b-with-16-bit-accuracy-2-4x-faster-than-bonsai-2-5-at-64-128k/193303)：Following the 9B Cuckoo v1 release, the next goal was to compress the hybrid reasoning model Qwen/Qwen3.8-27B without post-training or exte… | — | rss | 论坛帖 | 国际 | 12-08 |
-| HF 论坛 | [Stepwise ML: 118 free interactive lessons where you can watch ML concepts move](https://discuss.huggingface.co/t/stepwise-ml-118-free-interactive-lessons-where-you-can-watch-ml-concepts-move/193054)：I built Stepwise ML: 118 free, interactive lessons that explain ML concepts with diagrams you can change and watch, from gradient descent a… | — | rss | 论坛帖 | 国际 | 12-04 |
+| linux.do | [gpt明天重置了，怎么一晚上花完pro20x 88%周额度](https://linux.do/t/topic/3391162) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [「纪元」API 邀请码补货](https://linux.do/t/topic/3391427) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [震惊!你只需要花 105~150r，你就能够获得 7 天每天 3 小时共 21 小时的 skydive 额度！额外附赠 21 个Plus周限额](https://linux.do/t/topic/3390414) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [谷歌0元team的额度还真不少](https://linux.do/t/topic/3389805) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [[超详细教学] 教你从零开始，入坑域名、云服务器并部署 New API + Open WebUI！](https://linux.do/t/topic/188813) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [Gemini 赠金怎么白嫖](https://linux.do/t/topic/3350297) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [免费的.com域名](https://linux.do/t/topic/3319310) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [免费域名白嫖汇总](https://linux.do/t/topic/3368079) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [我已暂时实现Token自由——用不完的Gemini](https://linux.do/t/topic/3391511) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% \| 新人注册…](https://linux.do/t/topic/3390767) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [（结束喽）谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有70%没用，快一点用](https://linux.do/t/topic/3390125) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [[Arena API]赠送 25 刀～佬友查收邮箱～](https://linux.do/t/topic/3388968) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [【Arena】GPT6.3Astra限时72小时免费使用](https://linux.do/t/topic/3388665) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [【服务器崩了 佬们稍等我几天】新！NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个(已加入签到功能)](https://linux.do/t/topic/3384027) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
 | linux.do | [GPT 合并后，plus额度太不经用了](https://linux.do/t/topic/3389183) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
 | linux.do | [【公益API】微调了一个 27B 单前向多模态决策/路由/重排/护栏模型 Verdict-27B，在线网页直接体验](https://linux.do/t/topic/3388128) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
 | linux.do | [deepseek-flash在dsh和codex里面哪个更省token？](https://linux.do/t/topic/3389426) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
