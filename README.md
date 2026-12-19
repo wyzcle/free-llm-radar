@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-19 05:55 (UTC+8)** ｜ 有效条目：**143** ｜ 48h 内新增：**74** ｜ 来源：linux.do(73)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(5)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-19 13:04 (UTC+8)** ｜ 有效条目：**148** ｜ 48h 内新增：**79** ｜ 来源：linux.do(78)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(5)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -80,7 +80,7 @@ _暂无条目_
 | Ollama Cloud | 2 \| No \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | OpenCode | /connect, or an environment variable per provider \| opencode.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
 | OpenCode Zen | 20 \| Registration \| 4M \| Text, Vision, Reasoning \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
-| [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 17 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Google: Lyria 4、Z.ai: GLM Latest (free)、Z.ai: GLM 5.3 (free)、Google: Lyria 3 Pro Preview、Google: Lyria 3 Clip Preview、ScaleDown: Toolcall (free)… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
+| [OpenRouter](https://openrouter.ai/models?max_price=0) | 当前 18 个免费模型，注册即可调用（有每日请求上限）。大上下文代表：Prime Intellect: INTELLECT-4 (free)、Google: Lyria 4、Z.ai: GLM Latest (free)、Z.ai: GLM 5.3 (free)、Google: Lyria 3 Pro Preview、Google: Lyria 3 Cli… | 注册 OpenRouter 后调用带 :free 后缀的模型 | openrouter | 官方 | 国际 | 09-03 |
 | [OpenRouter](https://go.manifest.build/openrouter) | 17 free models (marked with :free suffix). OpenAI SDK-compatible.｜免费模型 6 个：google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemo… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | OpenRouter | 25 \| Free tier + $10 topup → 1K RPD \| 1M \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | [OVHcloud AI Endpoints](https://go.manifest.build/ovhcloud-ai-endpoints) | Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.｜免费模型 9 个：Qwen3.5-397B-A17B、gpt-oss-120b、gpt-oss-20… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
@@ -112,7 +112,7 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 |
 
 
-## 社区动态（78）
+## 社区动态（83）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -121,6 +121,11 @@ _暂无条目_
 | HF 论坛 | [Free tool that finds dirty rows in datasets](https://discuss.huggingface.co/t/free-tool-that-finds-dirty-rows-in-datasets/193330)：I built a tool that checks tabular datasets for errors that basic checks miss. Example: in a public jobs dataset, one Autodesk vacancy had … | — | rss | 论坛帖 | 国际 | 12-09 |
 | HF 论坛 | [Cuckoo v2: Data-Free 4-Bit SPH Quant of Qwen3.8-27B with ≈16-Bit Accuracy, 2-4x…](https://discuss.huggingface.co/t/cuckoo-v2-data-free-4-bit-sph-quant-of-qwen3-8-27b-with-16-bit-accuracy-2-4x-faster-than-bonsai-2-5-at-64-128k/193303)：Following the 9B Cuckoo v1 release, the next goal was to compress the hybrid reasoning model Qwen/Qwen3.8-27B without post-training or exte… | — | rss | 论坛帖 | 国际 | 12-08 |
 | HF 论坛 | [Stepwise ML: 118 free interactive lessons where you can watch ML concepts move](https://discuss.huggingface.co/t/stepwise-ml-118-free-interactive-lessons-where-you-can-watch-ml-concepts-move/193054)：I built Stepwise ML: 118 free, interactive lessons that explain ML concepts with diagrams you can change and watch, from gradient descent a… | — | rss | 论坛帖 | 国际 | 12-04 |
+| linux.do | [GPT 合并后，plus额度太不经用了](https://linux.do/t/topic/3389183) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [【公益API】微调了一个 27B 单前向多模态决策/路由/重排/护栏模型 Verdict-27B，在线网页直接体验](https://linux.do/t/topic/3388128) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [deepseek-flash在dsh和codex里面哪个更省token？](https://linux.do/t/topic/3389426) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [令人费解的是，GPT免费用户可以用到luna模型，而订阅用户额度耗尽后只能使用instant？](https://linux.do/t/topic/3389440) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [如果你是很早一批的谷歌学生认证，现在请检查你的邮箱。继续免费一年](https://linux.do/t/topic/3376228) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
 | linux.do | [一加15海外版免费领取3个月gemini pro有大佬研究吗](https://linux.do/t/topic/3388288) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
 | linux.do | [各位佬们有 tg 链接吗 签到领 muse token](https://linux.do/t/topic/3388191) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
 | linux.do | [token用不完的可以来这打比赛赚钱了，总奖金11万欧，前五十都有奖金拿，至少800欧](https://linux.do/t/topic/3375387) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
