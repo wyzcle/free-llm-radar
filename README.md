@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-19 19:58 (UTC+8)** ｜ 有效条目：**161** ｜ 48h 内新增：**93** ｜ 来源：linux.do(92)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(4)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-20 00:59 (UTC+8)** ｜ 有效条目：**170** ｜ 48h 内新增：**84** ｜ 来源：linux.do(101)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(4)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -112,7 +112,7 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 |
 
 
-## 社区动态（96）
+## 社区动态（105）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -120,6 +120,15 @@ _暂无条目_
 | HF 论坛 | [Free dataset: 600 U.S. federal court rulings paired with the original complaints](https://discuss.huggingface.co/t/free-dataset-600-u-s-federal-court-rulings-paired-with-the-original-complaints/193383)：I built a dataset to evaluate if AI models can forecast how a judge will rule on a lawsuit just from the complaint text submitted. This is … | — | rss | 论坛帖 | 国际 | 12-10 |
 | HF 论坛 | [Free tool that finds dirty rows in datasets](https://discuss.huggingface.co/t/free-tool-that-finds-dirty-rows-in-datasets/193330)：I built a tool that checks tabular datasets for errors that basic checks miss. Example: in a public jobs dataset, one Autodesk vacancy had … | — | rss | 论坛帖 | 国际 | 12-09 |
 | HF 论坛 | [Cuckoo v2: Data-Free 4-Bit SPH Quant of Qwen3.8-27B with ≈16-Bit Accuracy, 2-4x…](https://discuss.huggingface.co/t/cuckoo-v2-data-free-4-bit-sph-quant-of-qwen3-8-27b-with-16-bit-accuracy-2-4x-faster-than-bonsai-2-5-at-64-128k/193303)：Following the 9B Cuckoo v1 release, the next goal was to compress the hybrid reasoning model Qwen/Qwen3.8-27B without post-training or exte… | — | rss | 论坛帖 | 国际 | 12-08 |
+| linux.do | [Gemini Team怎么白嫖高级版](https://linux.do/t/topic/3392824) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
+| linux.do | [最值得让你耗费token造的轮子](https://linux.do/t/topic/3392760) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
+| linux.do | [Claude pro周额度有15~19个5h额度，感觉不太合理](https://linux.do/t/topic/3392253) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
+| linux.do | [Gemini 额度实测 2300-2400 刀/周](https://linux.do/t/topic/3392509) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
+| linux.do | [【开源自荐】EdgeEver：这可能是 AI 时代最好用的开源笔记软件（3.4k Star / 1.7k Fork，CF 免费托管 / Docker 自建）](https://linux.do/t/topic/3051362) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
+| linux.do | [找到了个不知道什么原理的GPT无限额度bug](https://linux.do/t/topic/3392892) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
+| linux.do | [EPIC假日特卖第4款免费领取《千年抵抗》【仅24小时】【截止至12月21日0点】](https://linux.do/t/topic/3392919) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
+| linux.do | [gemini额度实在用不完,真心话大冒险](https://linux.do/t/topic/3392777) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
+| linux.do | [【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元](https://linux.do/t/topic/3391755) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
 | linux.do | [gpt明天重置了，怎么一晚上花完pro20x 88%周额度](https://linux.do/t/topic/3391162) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
 | linux.do | [「纪元」API 邀请码补货](https://linux.do/t/topic/3391427) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
 | linux.do | [震惊!你只需要花 105~150r，你就能够获得 7 天每天 3 小时共 21 小时的 skydive 额度！额外附赠 21 个Plus周限额](https://linux.do/t/topic/3390414) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
@@ -194,24 +203,24 @@ _暂无条目_
 | linux.do | [【已出】免费送一个云悠洛杉矶4837ISP-TCVM - Mini NTT伪家宽](https://linux.do/t/topic/3381384) | — | linux.do | 论坛帖 | 国内 | 12-18 🆕 |
 | linux.do | [GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍（无了）](https://linux.do/t/topic/3380483) | — | linux.do | 论坛帖 | 国内 | 12-18 🆕 |
 | linux.do | [【白嫖提速·附作业】甲骨文大阪 VPS网络优化，下载 35M → 400M](https://linux.do/t/topic/3365884) | — | linux.do | 论坛帖 | 国内 | 12-18 🆕 |
-| linux.do | [Solare 免费领服务器](https://linux.do/t/topic/3380691) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [佬们gemini的team免费的5席位是不是周限啊](https://linux.do/t/topic/3380458) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [【Crab Ai】你用我买单！！平台限时补贴免费300次gpt-6.3-astra！付费渠道gpt-6.3-astra全站5折计费！！！新老用户回帖均可免费领…](https://linux.do/t/topic/3371755) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [chatgpt的免费plus什么卡可以过](https://linux.do/t/topic/3380642) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [【富可敌国】买AI月卡送16核32G服务器？我嘞个 Token 啊！活动套餐低至 0.05 倍率还不降智？回帖还送 30 刀试用包](https://linux.do/t/topic/3372714) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量](https://linux.do/t/topic/3380656) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍](https://linux.do/t/topic/3380483) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [commandcode go不用了免费分享了要的自取](https://linux.do/t/topic/3380167) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [欧洲年费500+的全平台笔记软件 Craft，.cn 教育邮箱免费领会员](https://linux.do/t/topic/3380137) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [enzonic官方的VPN免费节点，每个月50个g。](https://linux.do/t/topic/3379789) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [（十七公益）17号free生图GPT 2w+](https://linux.do/t/topic/3378460) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [再送两个Muse 10亿token号](https://linux.do/t/topic/3378291) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [【已领完】【福利】Muse 账号赠送，自带独立查码页（第 1 批 53 个）](https://linux.do/t/topic/3377803) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 比 OpenAI 官方最高优惠 96%、deepseek-v4…](https://linux.do/t/topic/3377333) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [【key ruo公益站】全员补偿 1000 API 额度！暂停两天，回来给大家上新模型！](https://linux.do/t/topic/3368031) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [500多个muse免费领取](https://linux.do/t/topic/3350700) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [【公益推广】GPT-image系列公益生图站、支持API、画廊与创意广场挑选喜爱的图](https://linux.do/t/topic/3361251) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
-| linux.do | [【皮皮智绘】生图公益站/支持NSFW/支持API/支持青春版/支持Grok模型/支持deepseek-v4.1-flash](https://linux.do/t/topic/3346614) | — | linux.do | 论坛帖 | 国内 | 12-17 🆕 |
+| linux.do | [Solare 免费领服务器](https://linux.do/t/topic/3380691) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [佬们gemini的team免费的5席位是不是周限啊](https://linux.do/t/topic/3380458) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [【Crab Ai】你用我买单！！平台限时补贴免费300次gpt-6.3-astra！付费渠道gpt-6.3-astra全站5折计费！！！新老用户回帖均可免费领…](https://linux.do/t/topic/3371755) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [chatgpt的免费plus什么卡可以过](https://linux.do/t/topic/3380642) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [【富可敌国】买AI月卡送16核32G服务器？我嘞个 Token 啊！活动套餐低至 0.05 倍率还不降智？回帖还送 30 刀试用包](https://linux.do/t/topic/3372714) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量](https://linux.do/t/topic/3380656) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍](https://linux.do/t/topic/3380483) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [commandcode go不用了免费分享了要的自取](https://linux.do/t/topic/3380167) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [欧洲年费500+的全平台笔记软件 Craft，.cn 教育邮箱免费领会员](https://linux.do/t/topic/3380137) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [enzonic官方的VPN免费节点，每个月50个g。](https://linux.do/t/topic/3379789) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [（十七公益）17号free生图GPT 2w+](https://linux.do/t/topic/3378460) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [再送两个Muse 10亿token号](https://linux.do/t/topic/3378291) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [【已领完】【福利】Muse 账号赠送，自带独立查码页（第 1 批 53 个）](https://linux.do/t/topic/3377803) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 比 OpenAI 官方最高优惠 96%、deepseek-v4…](https://linux.do/t/topic/3377333) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [【key ruo公益站】全员补偿 1000 API 额度！暂停两天，回来给大家上新模型！](https://linux.do/t/topic/3368031) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [500多个muse免费领取](https://linux.do/t/topic/3350700) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [【公益推广】GPT-image系列公益生图站、支持API、画廊与创意广场挑选喜爱的图](https://linux.do/t/topic/3361251) | — | linux.do | 论坛帖 | 国内 | 12-17 |
+| linux.do | [【皮皮智绘】生图公益站/支持NSFW/支持API/支持青春版/支持Grok模型/支持deepseek-v4.1-flash](https://linux.do/t/topic/3346614) | — | linux.do | 论坛帖 | 国内 | 12-17 |
 
 
 ---
