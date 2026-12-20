@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-21 01:17 (UTC+8)** ｜ 有效条目：**198** ｜ 48h 内新增：**75** ｜ 来源：linux.do(127)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(6)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-21 05:32 (UTC+8)** ｜ 有效条目：**205** ｜ 48h 内新增：**82** ｜ 来源：linux.do(134)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(6)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -112,7 +112,7 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 |
 
 
-## 社区动态（133）
+## 社区动态（140）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -122,6 +122,13 @@ _暂无条目_
 | HF 论坛 | [Free dataset: 600 U.S. federal court rulings paired with the original complaints](https://discuss.huggingface.co/t/free-dataset-600-u-s-federal-court-rulings-paired-with-the-original-complaints/193383)：I built a dataset to evaluate if AI models can forecast how a judge will rule on a lawsuit just from the complaint text submitted. This is … | — | rss | 论坛帖 | 国际 | 12-10 |
 | HF 论坛 | [Free tool that finds dirty rows in datasets](https://discuss.huggingface.co/t/free-tool-that-finds-dirty-rows-in-datasets/193330)：I built a tool that checks tabular datasets for errors that basic checks miss. Example: in a public jobs dataset, one Autodesk vacancy had … | — | rss | 论坛帖 | 国际 | 12-09 |
 | HF 论坛 | [Cuckoo v2: Data-Free 4-Bit SPH Quant of Qwen3.8-27B with ≈16-Bit Accuracy, 2-4x…](https://discuss.huggingface.co/t/cuckoo-v2-data-free-4-bit-sph-quant-of-qwen3-8-27b-with-16-bit-accuracy-2-4x-faster-than-bonsai-2-5-at-64-128k/193303)：Following the 9B Cuckoo v1 release, the next goal was to compress the hybrid reasoning model Qwen/Qwen3.8-27B without post-training or exte… | — | rss | 论坛帖 | 国际 | 12-08 |
+| linux.do | [购买deepseek token ,那个官方平台最划算？](https://linux.do/t/topic/3378228) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [悲惨世界最新电影哪里能免费看呀](https://linux.do/t/topic/3331502) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [我嘞个2000+tokens/s](https://linux.do/t/topic/3395524) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [【自荐】开发了几个月的输入法：有拼音/双拼、86版五笔、拼音五笔可以同时输入的（免费，将程序给你们使用反馈问题，将问题修复后再整理开源）](https://linux.do/t/topic/3397738) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [Antigravity的额度用完了, 怎么把Gemini APP的额度整到Antigravity继续使用?](https://linux.do/t/topic/3353103) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [ollma 59刀额度 15刀](https://linux.do/t/topic/3396817) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [【开源推广】Oh-My-CPA (OMC)：更强大的 CLIProxyAPI 管理面板 (支持Google AI Ultra登录)](https://linux.do/t/topic/3338480) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
 | linux.do | [EPIC喜+1 \| 假日特卖第5款免费领取《守墓人》【仅24小时】【截止至12月22日0点】](https://linux.do/t/topic/3397415) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
 | linux.do | [啥情况啊，没用过5.6luna啊，额度也没撞墙](https://linux.do/t/topic/3397279) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
 | linux.do | [反重力调用Gemini额度](https://linux.do/t/topic/3397379) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
