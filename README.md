@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-21 05:32 (UTC+8)** ｜ 有效条目：**205** ｜ 48h 内新增：**82** ｜ 来源：linux.do(134)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(6)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-21 13:31 (UTC+8)** ｜ 有效条目：**213** ｜ 48h 内新增：**66** ｜ 来源：linux.do(142)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(6)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -100,7 +100,7 @@ _暂无条目_
 | --- | --- | --- | --- | --- | --- | --- |
 | [Aion Labs](https://go.manifest.build/aion-labs) | Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.｜免费模型 4 个：aion-labs/ai… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | [Cloudflare Workers AI](https://go.manifest.build/cloudflare-workers-ai) | 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. Native API base URL: https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run Ope… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
-| [CLōD](https://go.manifest.build/cl-d) | Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatibl… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 12-19 🆕 |
+| [CLōD](https://go.manifest.build/cl-d) | Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatibl… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 12-19 |
 | [Vaaya](https://go.manifest.build/vaaya) | Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old.｜免费模型 4 个：openai/gpt-oss-… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 12-11 |
 
 
@@ -112,7 +112,7 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 |
 
 
-## 社区动态（140）
+## 社区动态（148）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -122,6 +122,14 @@ _暂无条目_
 | HF 论坛 | [Free dataset: 600 U.S. federal court rulings paired with the original complaints](https://discuss.huggingface.co/t/free-dataset-600-u-s-federal-court-rulings-paired-with-the-original-complaints/193383)：I built a dataset to evaluate if AI models can forecast how a judge will rule on a lawsuit just from the complaint text submitted. This is … | — | rss | 论坛帖 | 国际 | 12-10 |
 | HF 论坛 | [Free tool that finds dirty rows in datasets](https://discuss.huggingface.co/t/free-tool-that-finds-dirty-rows-in-datasets/193330)：I built a tool that checks tabular datasets for errors that basic checks miss. Example: in a public jobs dataset, one Autodesk vacancy had … | — | rss | 论坛帖 | 国际 | 12-09 |
 | HF 论坛 | [Cuckoo v2: Data-Free 4-Bit SPH Quant of Qwen3.8-27B with ≈16-Bit Accuracy, 2-4x…](https://discuss.huggingface.co/t/cuckoo-v2-data-free-4-bit-sph-quant-of-qwen3-8-27b-with-16-bit-accuracy-2-4x-faster-than-bonsai-2-5-at-64-128k/193303)：Following the 9B Cuckoo v1 release, the next goal was to compress the hybrid reasoning model Qwen/Qwen3.8-27B without post-training or exte… | — | rss | 论坛帖 | 国际 | 12-08 |
+| linux.do | [使用腾讯云机器部署workbuddy2api的尽快迁移](https://linux.do/t/topic/3185445) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [Ollama cloud老套餐额度估计](https://linux.do/t/topic/3399580) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [建议所有自费 Token 上班的 AI 严格遵守](https://linux.do/t/topic/3399346) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [【富可敌国】嘀嘀嘀 AI 注册就能用 Gemini Helium Neon Carbon，GPT 绘图和 Luna 免费用，新用户评论再送 ¥3](https://linux.do/t/topic/3398365) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [Token Harbor试试水](https://linux.do/t/topic/3399804) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [【RelayRouter】留 ID 送最高价值人民币 50 元额度｜gemini-helium 已上架，最高比官方优惠 85%｜送 CDK 持续补量](https://linux.do/t/topic/3398807) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [PixAI 免费积分 我领取了16万](https://linux.do/t/topic/3398521) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
+| linux.do | [喜加一｜EPIC 限免（12.21）：「守墓人」](https://linux.do/t/topic/3397867) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
 | linux.do | [购买deepseek token ,那个官方平台最划算？](https://linux.do/t/topic/3378228) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
 | linux.do | [悲惨世界最新电影哪里能免费看呀](https://linux.do/t/topic/3331502) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
 | linux.do | [我嘞个2000+tokens/s](https://linux.do/t/topic/3395524) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
@@ -178,29 +186,29 @@ _暂无条目_
 | linux.do | [[Arena API]赠送 25 刀～佬友查收邮箱～](https://linux.do/t/topic/3388968) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
 | linux.do | [【Arena】GPT6.3Astra限时72小时免费使用](https://linux.do/t/topic/3388665) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
 | linux.do | [【服务器崩了 佬们稍等我几天】新！NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个(已加入签到功能)](https://linux.do/t/topic/3384027) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [GPT 合并后，plus额度太不经用了](https://linux.do/t/topic/3389183) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [【公益API】微调了一个 27B 单前向多模态决策/路由/重排/护栏模型 Verdict-27B，在线网页直接体验](https://linux.do/t/topic/3388128) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [deepseek-flash在dsh和codex里面哪个更省token？](https://linux.do/t/topic/3389426) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [令人费解的是，GPT免费用户可以用到luna模型，而订阅用户额度耗尽后只能使用instant？](https://linux.do/t/topic/3389440) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [如果你是很早一批的谷歌学生认证，现在请检查你的邮箱。继续免费一年](https://linux.do/t/topic/3376228) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [一加15海外版免费领取3个月gemini pro有大佬研究吗](https://linux.do/t/topic/3388288) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [各位佬们有 tg 链接吗 签到领 muse token](https://linux.do/t/topic/3388191) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [token用不完的可以来这打比赛赚钱了，总奖金11万欧，前五十都有奖金拿，至少800欧](https://linux.do/t/topic/3375387) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢…](https://linux.do/t/topic/3387146) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [现在gpt pro 的赠送 key哪里能购买吗？](https://linux.do/t/topic/3189743) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度](https://linux.do/t/topic/3388270) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [【富可敌国】上周真的很伤心受挫，飓星API 001活动继续加码吧，把赚到的钱都回归到自己的事业和客户上吧，顶帖送3刀！！！社会只追捧年少有为，从不体验人间难捱…](https://linux.do/t/topic/3374141) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [解锁第三方 API 在 Claude Desktop 内的 Computer Use & Browser Use](https://linux.do/t/topic/2887394) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [【富可敌国】嘀嘀嘀 AI 之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3](https://linux.do/t/topic/3356707) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [【求助】如何在sub2中部署oai赠金的api](https://linux.do/t/topic/3387713) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro](https://linux.do/t/topic/3388215) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [体感 google 绝对降额度了](https://linux.do/t/topic/3381862) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [全网无损音乐播放器（免费播放下载）](https://linux.do/t/topic/3218803) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [【公益API】开源微调了一个 27B 单前向多模态决策/路由/重排/护栏模型 Verdict-27B，在线网页直接体验](https://linux.do/t/topic/3388128) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [🎄喜加一 \| EPIC 圣诞限免（12.19）：「黑暗牧场」和 「速速上菜！」](https://linux.do/t/topic/3387982) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [EPIC今日可免费领取游戏《速速上菜！》【仅24小时】【截止至12月20日0点】](https://linux.do/t/topic/3387979) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [localhost.cc 加入PSL的免费二级域名](https://linux.do/t/topic/3387293) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
-| linux.do | [Epic 免费游戏《碧海黑帆》豪华版](https://linux.do/t/topic/3387200) | — | linux.do | 论坛帖 | 国内 | 12-19 🆕 |
+| linux.do | [GPT 合并后，plus额度太不经用了](https://linux.do/t/topic/3389183) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [【公益API】微调了一个 27B 单前向多模态决策/路由/重排/护栏模型 Verdict-27B，在线网页直接体验](https://linux.do/t/topic/3388128) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [deepseek-flash在dsh和codex里面哪个更省token？](https://linux.do/t/topic/3389426) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [令人费解的是，GPT免费用户可以用到luna模型，而订阅用户额度耗尽后只能使用instant？](https://linux.do/t/topic/3389440) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [如果你是很早一批的谷歌学生认证，现在请检查你的邮箱。继续免费一年](https://linux.do/t/topic/3376228) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [一加15海外版免费领取3个月gemini pro有大佬研究吗](https://linux.do/t/topic/3388288) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [各位佬们有 tg 链接吗 签到领 muse token](https://linux.do/t/topic/3388191) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [token用不完的可以来这打比赛赚钱了，总奖金11万欧，前五十都有奖金拿，至少800欧](https://linux.do/t/topic/3375387) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢…](https://linux.do/t/topic/3387146) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [现在gpt pro 的赠送 key哪里能购买吗？](https://linux.do/t/topic/3189743) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度](https://linux.do/t/topic/3388270) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [【富可敌国】上周真的很伤心受挫，飓星API 001活动继续加码吧，把赚到的钱都回归到自己的事业和客户上吧，顶帖送3刀！！！社会只追捧年少有为，从不体验人间难捱…](https://linux.do/t/topic/3374141) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [解锁第三方 API 在 Claude Desktop 内的 Computer Use & Browser Use](https://linux.do/t/topic/2887394) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [【富可敌国】嘀嘀嘀 AI 之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3](https://linux.do/t/topic/3356707) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [【求助】如何在sub2中部署oai赠金的api](https://linux.do/t/topic/3387713) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro](https://linux.do/t/topic/3388215) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [体感 google 绝对降额度了](https://linux.do/t/topic/3381862) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [全网无损音乐播放器（免费播放下载）](https://linux.do/t/topic/3218803) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [【公益API】开源微调了一个 27B 单前向多模态决策/路由/重排/护栏模型 Verdict-27B，在线网页直接体验](https://linux.do/t/topic/3388128) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [🎄喜加一 \| EPIC 圣诞限免（12.19）：「黑暗牧场」和 「速速上菜！」](https://linux.do/t/topic/3387982) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [EPIC今日可免费领取游戏《速速上菜！》【仅24小时】【截止至12月20日0点】](https://linux.do/t/topic/3387979) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [localhost.cc 加入PSL的免费二级域名](https://linux.do/t/topic/3387293) | — | linux.do | 论坛帖 | 国内 | 12-19 |
+| linux.do | [Epic 免费游戏《碧海黑帆》豪华版](https://linux.do/t/topic/3387200) | — | linux.do | 论坛帖 | 国内 | 12-19 |
 | linux.do | [免费 VPS 更新了，数量不多，看到速去](https://linux.do/t/topic/3375461) | — | linux.do | 论坛帖 | 国内 | 12-18 |
 | linux.do | [自建了一个sub2api，再也不用到处找公益站了](https://linux.do/t/topic/3386772) | — | linux.do | 论坛帖 | 国内 | 12-18 |
 | linux.do | [合并额度后太糟心了......plus还值得吗？](https://linux.do/t/topic/3386316) | — | linux.do | 论坛帖 | 国内 | 12-18 |
