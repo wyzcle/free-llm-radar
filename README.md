@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-21 23:06 (UTC+8)** ｜ 有效条目：**223** ｜ 48h 内新增：**62** ｜ 来源：linux.do(152)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(14)、rss(6)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-22 08:29 (UTC+8)** ｜ 有效条目：**231** ｜ 48h 内新增：**56** ｜ 来源：linux.do(159)、open-free-llm-api/awesome-freellm-apis(29)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(15)、rss(6)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -29,7 +29,7 @@
 _暂无条目_
 
 
-## 永久免费层（59）
+## 永久免费层（60）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -86,6 +86,7 @@ _暂无条目_
 | [OVHcloud AI Endpoints](https://go.manifest.build/ovhcloud-ai-endpoints) | Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.｜免费模型 9 个：Qwen3.5-397B-A17B、gpt-oss-120b、gpt-oss-20… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | OVHcloud AI Endpoints | 8 \| No \| 262K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Perch AI | 3 \| No \| 0 \| Multimodal \| - | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 11-24 |
+| [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) | CLI + API \| Apple Silicon Macs only (MLX), OpenAI- and Anthropic-compatible endpoint, Apache-2.0; sends anonymous usage stats unless started with --no-telemetry `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 12-22 🆕 |
 | [Runcrate](https://go.manifest.build/runcrate) | Free usage on five open models with a GitHub sign-in, no credit card required (the no-card free usage applies to GitHub sign-ins only; a Google sign-up needs a card on file). One … | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 11-24 |
 | [SiliconFlow](https://go.manifest.build/siliconflow) | Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid.｜免费模型 1 个：tencent/Hunyuan-MT-7B | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国内 | 09-03 |
 | SiliconFlow | 2 \| No \| 0 \| Text \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
@@ -112,7 +113,7 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 |
 
 
-## 社区动态（158）
+## 社区动态（165）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -122,6 +123,13 @@ _暂无条目_
 | HF 论坛 | [Free dataset: 600 U.S. federal court rulings paired with the original complaints](https://discuss.huggingface.co/t/free-dataset-600-u-s-federal-court-rulings-paired-with-the-original-complaints/193383)：I built a dataset to evaluate if AI models can forecast how a judge will rule on a lawsuit just from the complaint text submitted. This is … | — | rss | 论坛帖 | 国际 | 12-10 |
 | HF 论坛 | [Free tool that finds dirty rows in datasets](https://discuss.huggingface.co/t/free-tool-that-finds-dirty-rows-in-datasets/193330)：I built a tool that checks tabular datasets for errors that basic checks miss. Example: in a public jobs dataset, one Autodesk vacancy had … | — | rss | 论坛帖 | 国际 | 12-09 |
 | HF 论坛 | [Cuckoo v2: Data-Free 4-Bit SPH Quant of Qwen3.8-27B with ≈16-Bit Accuracy, 2-4x…](https://discuss.huggingface.co/t/cuckoo-v2-data-free-4-bit-sph-quant-of-qwen3-8-27b-with-16-bit-accuracy-2-4x-faster-than-bonsai-2-5-at-64-128k/193303)：Following the 9B Cuckoo v1 release, the next goal was to compress the hybrid reasoning model Qwen/Qwen3.8-27B without post-training or exte… | — | rss | 论坛帖 | 国际 | 12-08 |
+| linux.do | [Kiro 12月31日前订阅赠送10000积分](https://linux.do/t/topic/3404078) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
+| linux.do | [deepseek低价api是怎么来的](https://linux.do/t/topic/3050420) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
+| linux.do | [千问免费抽 10 万杯古茗](https://linux.do/t/topic/3382429) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
+| linux.do | [Opus5.6上线 圣诞福利送双倍额度+重置【等于白送一个月额度+吐槽+附常用清理提示词】](https://linux.do/t/topic/3404215) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
+| linux.do | [【富可敌国】【91Token】宝子们，我们又来拉新了~新客注册+评论+加群共领10刀体验金](https://linux.do/t/topic/3369429) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
+| linux.do | [EPIC喜+1 \| 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】](https://linux.do/t/topic/3404009) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
+| linux.do | [Oracle免费服务器](https://linux.do/t/topic/3403475) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
 | linux.do | [请教Hub站的动态渠道key要怎么配置最好， 采用赠送 100 LDC](https://linux.do/t/topic/3403293) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
 | linux.do | [Mistral的反代消耗的是“Included API usage”了，即使创建的是Vibe API，也无法使用“Included Vibe usage”额度…](https://linux.do/t/topic/3403235) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
 | linux.do | [【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万](https://linux.do/t/topic/3401844) | — | linux.do | 论坛帖 | 国内 | 12-21 🆕 |
@@ -168,20 +176,20 @@ _暂无条目_
 | linux.do | [都没有是吧，那我先来！实测Vercel Token Pass 5$](https://linux.do/t/topic/3394006) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
 | linux.do | [【公益API】MengMa AI生图公益站](https://linux.do/t/topic/3270558) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
 | linux.do | [喜加一｜EPIC 限免（12.20）：「1000x回击」](https://linux.do/t/topic/3393394) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [夜，越熬越晚，TOKEN是毒啊](https://linux.do/t/topic/3393302) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [GPT土区半价plus收到business免费试用邀请应该接受吗](https://linux.do/t/topic/3248018) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [[开源]白嫖用户可用的一款订阅节点自动测速和高级筛选工具](https://linux.do/t/topic/1211797) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [搞定了gemini日本学生pro，太开心了，然后gpt弹出来个，免费试用 ChatGPT Business 30 天](https://linux.do/t/topic/3240011) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到得奖利，评论领10元](https://linux.do/t/topic/3268791) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [Gemini Team怎么白嫖高级版](https://linux.do/t/topic/3392824) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [最值得让你耗费token造的轮子](https://linux.do/t/topic/3392760) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [Claude pro周额度有15~19个5h额度，感觉不太合理](https://linux.do/t/topic/3392253) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [Gemini 额度实测 2300-2400 刀/周](https://linux.do/t/topic/3392509) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [【开源自荐】EdgeEver：这可能是 AI 时代最好用的开源笔记软件（3.4k Star / 1.7k Fork，CF 免费托管 / Docker 自建）](https://linux.do/t/topic/3051362) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [找到了个不知道什么原理的GPT无限额度bug](https://linux.do/t/topic/3392892) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [EPIC假日特卖第4款免费领取《千年抵抗》【仅24小时】【截止至12月21日0点】](https://linux.do/t/topic/3392919) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [gemini额度实在用不完,真心话大冒险](https://linux.do/t/topic/3392777) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
-| linux.do | [【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元](https://linux.do/t/topic/3391755) | — | linux.do | 论坛帖 | 国内 | 12-20 🆕 |
+| linux.do | [夜，越熬越晚，TOKEN是毒啊](https://linux.do/t/topic/3393302) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [GPT土区半价plus收到business免费试用邀请应该接受吗](https://linux.do/t/topic/3248018) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [[开源]白嫖用户可用的一款订阅节点自动测速和高级筛选工具](https://linux.do/t/topic/1211797) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [搞定了gemini日本学生pro，太开心了，然后gpt弹出来个，免费试用 ChatGPT Business 30 天](https://linux.do/t/topic/3240011) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到得奖利，评论领10元](https://linux.do/t/topic/3268791) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [Gemini Team怎么白嫖高级版](https://linux.do/t/topic/3392824) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [最值得让你耗费token造的轮子](https://linux.do/t/topic/3392760) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [Claude pro周额度有15~19个5h额度，感觉不太合理](https://linux.do/t/topic/3392253) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [Gemini 额度实测 2300-2400 刀/周](https://linux.do/t/topic/3392509) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [【开源自荐】EdgeEver：这可能是 AI 时代最好用的开源笔记软件（3.4k Star / 1.7k Fork，CF 免费托管 / Docker 自建）](https://linux.do/t/topic/3051362) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [找到了个不知道什么原理的GPT无限额度bug](https://linux.do/t/topic/3392892) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [EPIC假日特卖第4款免费领取《千年抵抗》【仅24小时】【截止至12月21日0点】](https://linux.do/t/topic/3392919) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [gemini额度实在用不完,真心话大冒险](https://linux.do/t/topic/3392777) | — | linux.do | 论坛帖 | 国内 | 12-20 |
+| linux.do | [【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元](https://linux.do/t/topic/3391755) | — | linux.do | 论坛帖 | 国内 | 12-20 |
 | linux.do | [gpt明天重置了，怎么一晚上花完pro20x 88%周额度](https://linux.do/t/topic/3391162) | — | linux.do | 论坛帖 | 国内 | 12-19 |
 | linux.do | [「纪元」API 邀请码补货](https://linux.do/t/topic/3391427) | — | linux.do | 论坛帖 | 国内 | 12-19 |
 | linux.do | [震惊!你只需要花 105~150r，你就能够获得 7 天每天 3 小时共 21 小时的 skydive 额度！额外附赠 21 个Plus周限额](https://linux.do/t/topic/3390414) | — | linux.do | 论坛帖 | 国内 | 12-19 |
