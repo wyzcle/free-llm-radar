@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T05:58:43+00:00",
-  "count": 541,
+  "updated_at": "2026-12-24T13:46:39+00:00",
+  "count": 556,
   "items": [
     {
       "id": "572986645cc0",
@@ -17,7 +17,7 @@
       "confidence": "official",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -51,7 +51,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -68,7 +68,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -102,7 +102,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -119,7 +119,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -136,7 +136,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -170,7 +170,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -187,7 +187,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -204,7 +204,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -221,7 +221,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -255,7 +255,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -272,7 +272,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -289,7 +289,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -1786,7 +1786,7 @@
       "confidence": "official",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -2364,7 +2364,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-10-23T17:04:48+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -3996,7 +3996,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-17T20:52:33+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4285,7 +4285,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-23T23:51:09+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4336,7 +4336,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4353,7 +4353,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4370,7 +4370,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4387,7 +4387,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4406,7 +4406,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4425,7 +4425,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4444,7 +4444,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4463,7 +4463,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4482,7 +4482,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4501,7 +4501,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4520,7 +4520,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4539,7 +4539,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4558,7 +4558,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4798,7 +4798,7 @@
         "self-host"
       ],
       "discovered_at": "2026-12-04T20:46:35+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4815,7 +4815,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-06T20:27:51+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4883,7 +4883,7 @@
       "confidence": "official",
       "tags": [],
       "discovered_at": "2026-12-09T20:50:27+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -4900,7 +4900,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-11T09:13:25+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -5869,7 +5869,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-18T21:55:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -5920,7 +5920,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-18T21:55:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -5937,7 +5937,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-18T21:55:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -6889,7 +6889,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-20T12:06:36+00:00",
-      "last_seen": "2026-12-23T05:56:04+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -6940,7 +6940,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-20T12:06:36+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -6957,7 +6957,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-20T12:06:36+00:00",
-      "last_seen": "2026-12-21T15:06:03+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -7110,7 +7110,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-20T17:17:42+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -7571,7 +7571,7 @@
         "self-host"
       ],
       "discovered_at": "2026-12-22T00:29:58+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8098,7 +8098,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-22T23:00:41+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8387,7 +8387,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8404,7 +8404,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8412,7 +8412,7 @@
       "title": "OpenRouter｜21 Free Provider Directory",
       "platform": "OpenRouter",
       "kind": "permanent",
-      "quota": "27 | Free | 1M | Text, Img, Aud, Vid, PDF | Get Key →",
+      "quota": "26 | Free | 1M | Text, Img, Aud, Vid, PDF | Get Key →",
       "expires": null,
       "howto": null,
       "url": "",
@@ -8421,7 +8421,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8438,7 +8438,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8455,7 +8455,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8472,7 +8472,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8489,7 +8489,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8506,7 +8506,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8523,7 +8523,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8540,7 +8540,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8557,7 +8557,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8574,7 +8574,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8591,7 +8591,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8608,7 +8608,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8625,7 +8625,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8642,7 +8642,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8659,7 +8659,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8676,7 +8676,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8693,7 +8693,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8710,7 +8710,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8727,7 +8727,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -8999,7 +8999,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -9033,7 +9033,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-24T05:58:43+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -9220,7 +9220,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-24T05:58:43+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     },
     {
@@ -9237,7 +9237,262 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-24T05:58:43+00:00",
-      "last_seen": "2026-12-24T05:58:43+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "4724255cc7ff",
+      "title": "【富可敌国】SoleAPI｜元旦充值加赠 12.24–1.3：累计最高加赠 1,200 Credits | Kiro-Claude恢复0.5x 约一折 Claude | 新人注册送 $5，回帖加群再送 $5",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3423524",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "c26718475fe3",
+      "title": "双倍额度的opus5.6真是蹬爽了、、",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3424081",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "81521c0500e4",
+      "title": "🎄【双旦福利】飓星API 圣诞限时 2 小时用多少返多少 + 每充 50 拆礼盒 + 元旦砸金蛋｜顶帖送3刀，进群领5刀！",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3423768",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "294b0d412817",
+      "title": "实测chatgpt普号和codex api的生图质量有所不同",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3424109",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "56115aaf0ba8",
+      "title": "【富可敌国】【4Z API】12/24｜claude-opus-5-6、claude-sonnet-5-6 等新模型开放接入",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3423759",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "81ed73b0418a",
+      "title": "【鸟站】月末了，一堆羊毛没干干净，全站加10刀额度，新开100名额。速登啊😭",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3422315",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "53743143b22e",
+      "title": "EPIC圣诞活动喜加一《Warframe》限时免费领！",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3422251",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "bb461a3a3463",
+      "title": "畅享落笔API",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3421882",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "f5d956ed2ff3",
+      "title": "Workbuddy 接入 HY 4.1 Flash免费到 1 月底。",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3421846",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "8e427c03603b",
+      "title": "感觉这额度没什么用。。。 200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3421806",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "171a0ba04488",
+      "title": "（免费薅美国手机号）Visible官方免费试用注册（15天，无需信用卡，无需自动续订）",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3421762",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "6020554bcdf8",
+      "title": "wb国际版k3.2f免费三天，雷速蹬",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3421455",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "2cd88b6cc58d",
+      "title": "免费板烧鸡腿堡，麦当劳随单满20送",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3421235",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "90e77b9c7481",
+      "title": "【FastAI·双旦年末福利】$5,000 豪华奖池来袭！最高 $100 额度大奖，次次有奖，首次十连再享 8 折！",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3421207",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
+      "status": "active"
+    },
+    {
+      "id": "4951c767bc8f",
+      "title": "[Free n8n Template] Dual-Judge LLM Eval Gatekeeper (Groq + Local Ollama + Conditional Hugging Face Tie-Breaker)",
+      "platform": "HF 论坛",
+      "kind": "forum",
+      "quota": "My second n8n template was just officially approved on the n8n template library: Gate LLM responses with dual judges using Groq, Ollama, Hugging Face and Sheets | n8n workflow template Single-judge LLM evaluations are often noisy, while calling a heavier 3rd tie-breaker model on",
+      "expires": null,
+      "howto": null,
+      "url": "https://discuss.huggingface.co/t/free-n8n-template-dual-judge-llm-eval-gatekeeper-groq-local-ollama-conditional-hugging-face-tie-breaker/194503",
+      "source_name": "rss",
+      "region": "global",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-24T13:46:39+00:00",
+      "last_seen": "2026-12-24T13:46:39+00:00",
       "status": "active"
     }
   ]
