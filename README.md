@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-24 06:53 (UTC+8)** ｜ 有效条目：**306** ｜ 48h 内新增：**85** ｜ 来源：linux.do(214)、open-free-llm-api/awesome-freellm-apis(50)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(15)、rss(5)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-24 13:58 (UTC+8)** ｜ 有效条目：**320** ｜ 48h 内新增：**91** ｜ 来源：linux.do(227)、open-free-llm-api/awesome-freellm-apis(50)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(15)、rss(6)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -105,7 +105,7 @@ _暂无条目_
 | [OVHcloud AI Endpoints](https://go.manifest.build/ovhcloud-ai-endpoints) | Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.｜免费模型 9 个：Qwen3.5-397B-A17B、gpt-oss-120b、gpt-oss-20… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | OVHcloud AI Endpoints | 8 \| No \| 262K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Perch AI | 3 \| No \| 0 \| Multimodal \| - | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 11-24 |
-| [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) | CLI + API \| Apple Silicon Macs only (MLX), OpenAI- and Anthropic-compatible endpoint, Apache-2.0; sends anonymous usage stats unless started with --no-telemetry `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 12-22 🆕 |
+| [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) | CLI + API \| Apple Silicon Macs only (MLX), OpenAI- and Anthropic-compatible endpoint, Apache-2.0; sends anonymous usage stats unless started with --no-telemetry `self-host` | — | nejib1/Free-LLM | 清单收录 | 国际 | 12-22 |
 | [Runcrate](https://go.manifest.build/runcrate) | Free usage on five open models with a GitHub sign-in, no credit card required (the no-card free usage applies to GitHub sign-ins only; a Google sign-up needs a card on file). One … | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 11-24 |
 | SiliconFlow | 2 \| Phone verify \| — \| Text \| Get Key → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 12-24 🆕 |
 | [SiliconFlow](https://go.manifest.build/siliconflow) | Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid.｜免费模型 1 个：tencent/Hunyuan-MT-7B | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国内 | 09-03 |
@@ -134,15 +134,29 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 |
 
 
-## 社区动态（219）
+## 社区动态（233）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
+| HF 论坛 | [MiniMax-H3 Ref2VA in ComfyUI: AddGuide(frame_idx=0) + ref_audio causing static …](https://discuss.huggingface.co/t/minimax-h3-ref2va-in-comfyui-addguide-frame-idx-0-ref-audio-causing-static-pose-0-05px-flow-mid-clip-mouth-freeze-on-2d-anime-shift-conditioning-trade-offs/194482)：Running MiniMax-H3 Ref2VA locally on an RTX 5060 (8GB VRAM, ComfyUI) for 2D cel anime dialogue shots. On my last render (S03, shift_video=1… | — | rss | 论坛帖 | 国际 | 12-24 🆕 |
 | HF 论坛 | [A frontier model whose answers you can verify: Kimi K3.1 Pro](https://discuss.huggingface.co/t/a-frontier-model-whose-answers-you-can-verify-kimi-k3-1-pro/194439)：We now have a frontier model whose answers can be verified: Kimi K3.1 Pro, running byte-exact on any CPU or GPU. When a provider runs a lar… | — | rss | 论坛帖 | 国际 | 12-24 🆕 |
 | HF 论坛 | [Introducing ARC-SQ: Calibration-Free 3D Spherical Vector Quantization & Triton …](https://discuss.huggingface.co/t/introducing-arc-sq-calibration-free-3d-spherical-vector-quantization-triton-inference-engine/194229)：Introducing ARC-SQ: Calibration-Free 3D Spherical Vector Quantization &amp; Triton Inference Engine Most compression methods rely on 1D sca… | — | rss | 论坛帖 | 国际 | 12-20 |
 | HF 论坛 | [The First 100 Agents: how would your agent protect people without taking away t…](https://discuss.huggingface.co/t/the-first-100-agents-how-would-your-agent-protect-people-without-taking-away-their-freedom/194228)：What would make an AI agent refuse a request to “protect humanity”? And how could we tell whether its proposed safeguards would actually wo… | — | rss | 论坛帖 | 国际 | 12-20 |
 | HF 论坛 | [Agent Eval Harness Lite — free 10-case deterministic-first LLM agent eval kit](https://discuss.huggingface.co/t/agent-eval-harness-lite-free-10-case-deterministic-first-llm-agent-eval-kit/193455)：I built a small, deterministic-first evaluation harness for LLM agents and just published the Lite dataset on the Hub. Lite is 10 labelled … | — | rss | 论坛帖 | 国际 | 12-11 |
 | HF 论坛 | [Free dataset: 600 U.S. federal court rulings paired with the original complaints](https://discuss.huggingface.co/t/free-dataset-600-u-s-federal-court-rulings-paired-with-the-original-complaints/193383)：I built a dataset to evaluate if AI models can forecast how a judge will rule on a lawsuit just from the complaint text submitted. This is … | — | rss | 论坛帖 | 国际 | 12-10 |
+| linux.do | [【高级推广】Alpha Code｜Claude、GPT、Gemini三家额度通用，注册留言送5额度，有效反馈送10-20额度，深度体验送50额度](https://linux.do/t/topic/3420715) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [NBAPI公益站 今天速度不错 给目前所有在使用的佬 所有人增加30$！猛蹬！！](https://linux.do/t/topic/3418789) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [NBAPI公益站：这就是佬们的实力 今天目前蹬了13B(130亿)token](https://linux.do/t/topic/3420973) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [哪里还能薅到免费的大模型API?](https://linux.do/t/topic/3418880) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [ChatGPT额度到了，现在图都没法生成了？](https://linux.do/t/topic/3421156) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [Kimi 的套餐额度改进不错，继续坚持](https://linux.do/t/topic/3421055) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [【开源推广】 榨干网页版 Gemini 额度！一器两用！把网页端变成原生本地 MCP + 多 Agent 蜂群工作台（支持 Git Worktree 隔离改码…](https://linux.do/t/topic/3420925) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [福利来啦，鸭掌柜-订阅管理软件，限时免费](https://linux.do/t/topic/3420858) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse](https://linux.do/t/topic/3421015) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [[小渠道][netlify]白嫖几乎所有openrouter模型 6.3astra opus5.6 4neon ds1214](https://linux.do/t/topic/3420743) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [NBAPI公益站现在慢的问题 解决了 佬们清一下缓存](https://linux.do/t/topic/3420605) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [workbuddyai免费调用kimi-3.2-flash](https://linux.do/t/topic/3419208) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
+| linux.do | [【实时】【2026.12.24 12:00 切了nginx直连 访问慢问题恢复了 稳】【继续扬帆起航！】新！NBAPI公益站 注册送10$ 不定时发兑换码 上…](https://linux.do/t/topic/3384027) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
 | linux.do | [gorkbot可以免费使用了？？](https://linux.do/t/topic/3417932) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
 | linux.do | [Devin 送羊毛了 200🔪gpt 额度，只需要订阅 chatgpt 的账号即可](https://linux.do/t/topic/3418312) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
 | linux.do | [MegaSeek实测，每天一亿Token免费，但它说自己是Claude,测完发现有点猫腻……](https://linux.do/t/topic/3418242) | — | linux.do | 论坛帖 | 国内 | 12-24 🆕 |
@@ -198,13 +212,13 @@ _暂无条目_
 | linux.do | [【拉闸】Grok Premium疑似免费？](https://linux.do/t/topic/3407918) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
 | linux.do | [【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 \| 新人注册送 $5，回帖加群再送 $5](https://linux.do/t/topic/3406795) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
 | linux.do | [麦当劳免费薯条，满15随单](https://linux.do/t/topic/3406716) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
-| linux.do | [Kiro 12月31日前订阅赠送10000积分](https://linux.do/t/topic/3404078) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
-| linux.do | [deepseek低价api是怎么来的](https://linux.do/t/topic/3050420) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
-| linux.do | [千问免费抽 10 万杯古茗](https://linux.do/t/topic/3382429) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
-| linux.do | [Opus5.6上线 圣诞福利送双倍额度+重置【等于白送一个月额度+吐槽+附常用清理提示词】](https://linux.do/t/topic/3404215) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
-| linux.do | [【富可敌国】【91Token】宝子们，我们又来拉新了~新客注册+评论+加群共领10刀体验金](https://linux.do/t/topic/3369429) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
-| linux.do | [EPIC喜+1 \| 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】](https://linux.do/t/topic/3404009) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
-| linux.do | [Oracle免费服务器](https://linux.do/t/topic/3403475) | — | linux.do | 论坛帖 | 国内 | 12-22 🆕 |
+| linux.do | [Kiro 12月31日前订阅赠送10000积分](https://linux.do/t/topic/3404078) | — | linux.do | 论坛帖 | 国内 | 12-22 |
+| linux.do | [deepseek低价api是怎么来的](https://linux.do/t/topic/3050420) | — | linux.do | 论坛帖 | 国内 | 12-22 |
+| linux.do | [千问免费抽 10 万杯古茗](https://linux.do/t/topic/3382429) | — | linux.do | 论坛帖 | 国内 | 12-22 |
+| linux.do | [Opus5.6上线 圣诞福利送双倍额度+重置【等于白送一个月额度+吐槽+附常用清理提示词】](https://linux.do/t/topic/3404215) | — | linux.do | 论坛帖 | 国内 | 12-22 |
+| linux.do | [【富可敌国】【91Token】宝子们，我们又来拉新了~新客注册+评论+加群共领10刀体验金](https://linux.do/t/topic/3369429) | — | linux.do | 论坛帖 | 国内 | 12-22 |
+| linux.do | [EPIC喜+1 \| 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】](https://linux.do/t/topic/3404009) | — | linux.do | 论坛帖 | 国内 | 12-22 |
+| linux.do | [Oracle免费服务器](https://linux.do/t/topic/3403475) | — | linux.do | 论坛帖 | 国内 | 12-22 |
 | linux.do | [请教Hub站的动态渠道key要怎么配置最好， 采用赠送 100 LDC](https://linux.do/t/topic/3403293) | — | linux.do | 论坛帖 | 国内 | 12-21 |
 | linux.do | [Mistral的反代消耗的是“Included API usage”了，即使创建的是Vibe API，也无法使用“Included Vibe usage”额度…](https://linux.do/t/topic/3403235) | — | linux.do | 论坛帖 | 国内 | 12-21 |
 | linux.do | [【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万](https://linux.do/t/topic/3401844) | — | linux.do | 论坛帖 | 国内 | 12-21 |
