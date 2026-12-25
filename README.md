@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-25 06:49 (UTC+8)** ｜ 有效条目：**351** ｜ 48h 内新增：**108** ｜ 来源：linux.do(258)、open-free-llm-api/awesome-freellm-apis(50)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(15)、rss(6)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-25 13:55 (UTC+8)** ｜ 有效条目：**365** ｜ 48h 内新增：**111** ｜ 来源：linux.do(271)、open-free-llm-api/awesome-freellm-apis(50)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(15)、rss(7)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -134,16 +134,30 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 |
 
 
-## 社区动态（264）
+## 社区动态（278）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
+| HF 论坛 | [Any free compute credits or research grants for RL experiments right now?](https://discuss.huggingface.co/t/any-free-compute-credits-or-research-grants-for-rl-experiments-right-now/194540)：I’m building RL environments for AI agents and the training runs are starting to eat real compute. Does anyone know which programs are open… | — | rss | 论坛帖 | 国际 | 12-25 🆕 |
 | HF 论坛 | [[Free n8n Template] Dual-Judge LLM Eval Gatekeeper (Groq + Local Ollama + Condi…](https://discuss.huggingface.co/t/free-n8n-template-dual-judge-llm-eval-gatekeeper-groq-local-ollama-conditional-hugging-face-tie-breaker/194503)：My second n8n template was just officially approved on the n8n template library: Gate LLM responses with dual judges using Groq, Ollama, Hu… | — | rss | 论坛帖 | 国际 | 12-24 🆕 |
 | HF 论坛 | [MiniMax-H3 Ref2VA in ComfyUI: AddGuide(frame_idx=0) + ref_audio causing static …](https://discuss.huggingface.co/t/minimax-h3-ref2va-in-comfyui-addguide-frame-idx-0-ref-audio-causing-static-pose-0-05px-flow-mid-clip-mouth-freeze-on-2d-anime-shift-conditioning-trade-offs/194482)：Running MiniMax-H3 Ref2VA locally on an RTX 5060 (8GB VRAM, ComfyUI) for 2D cel anime dialogue shots. On my last render (S03, shift_video=1… | — | rss | 论坛帖 | 国际 | 12-24 🆕 |
 | HF 论坛 | [A frontier model whose answers you can verify: Kimi K3.1 Pro](https://discuss.huggingface.co/t/a-frontier-model-whose-answers-you-can-verify-kimi-k3-1-pro/194439)：We now have a frontier model whose answers can be verified: Kimi K3.1 Pro, running byte-exact on any CPU or GPU. When a provider runs a lar… | — | rss | 论坛帖 | 国际 | 12-24 🆕 |
 | HF 论坛 | [Introducing ARC-SQ: Calibration-Free 3D Spherical Vector Quantization & Triton …](https://discuss.huggingface.co/t/introducing-arc-sq-calibration-free-3d-spherical-vector-quantization-triton-inference-engine/194229)：Introducing ARC-SQ: Calibration-Free 3D Spherical Vector Quantization &amp; Triton Inference Engine Most compression methods rely on 1D sca… | — | rss | 论坛帖 | 国际 | 12-20 |
 | HF 论坛 | [The First 100 Agents: how would your agent protect people without taking away t…](https://discuss.huggingface.co/t/the-first-100-agents-how-would-your-agent-protect-people-without-taking-away-their-freedom/194228)：What would make an AI agent refuse a request to “protect humanity”? And how could we tell whether its proposed safeguards would actually wo… | — | rss | 论坛帖 | 国际 | 12-20 |
 | HF 论坛 | [Agent Eval Harness Lite — free 10-case deterministic-first LLM agent eval kit](https://discuss.huggingface.co/t/agent-eval-harness-lite-free-10-case-deterministic-first-llm-agent-eval-kit/193455)：I built a small, deterministic-first evaluation harness for LLM agents and just published the Lite dataset on the Hub. Lite is 10 labelled … | — | rss | 论坛帖 | 国际 | 12-11 |
+| linux.do | [【开源推广】CrossDesk：一款开源免费又好用的轻量级跨平台远程桌面软件](https://linux.do/t/topic/2961807) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [grok bot 两周免费邀请试用](https://linux.do/t/topic/3427680) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [NorthWest白嫖的域名 他这个dns动不了怎么回事啊啊？](https://linux.do/t/topic/3427766) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [【富可敌国】SoleAPI｜Kiro Claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 Claude \| 新人注册送 $5，回帖加群再送 $5](https://linux.do/t/topic/3427486) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [谷歌Antigravity额度增加了吗？](https://linux.do/t/topic/3427817) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [免费抽100万罐旺仔牛奶](https://linux.do/t/topic/3427468) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [grok bot免费两周试用](https://linux.do/t/topic/3426806) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [【OpenLux】12/25｜客户端GPT-4o 免费用，留 ID 送 3.5 元体验额度](https://linux.do/t/topic/3426724) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [【散了散了】切换代理地址可以刷出gpt的免费plus试用](https://linux.do/t/topic/3426709) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [支付宝免费送三日5GB流量，可在78个国家使用](https://linux.do/t/topic/3426604) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [【羊毛】ChatGPT Business 用户有机会领取 $50 Codex 额度！](https://linux.do/t/topic/3426328) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [URnetwork免费领每日30G家宽(貌似会跳？)，速度是真的顶啊](https://linux.do/t/topic/3426294) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
+| linux.do | [免费帮忙导出IPA，ios app打包](https://linux.do/t/topic/3425743) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
 | linux.do | [GPT活动免费领Team：Business标准席位首月$0](https://linux.do/t/topic/3425407) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
 | linux.do | [熬夜使劲蹬额度，额度不用完就重置会感觉亏麻了](https://linux.do/t/topic/3425289) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
 | linux.do | [Northwest薅的免费域名可以改NS了](https://linux.do/t/topic/3411714) | — | linux.do | 论坛帖 | 国内 | 12-25 🆕 |
@@ -217,17 +231,17 @@ _暂无条目_
 | linux.do | [龟壳撬开了，完全不清楚免费额度到底是多少](https://linux.do/t/topic/3412963) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
 | linux.do | [EPIC喜+1 \| 假日特卖第7款免费领取《抓抓地牢》【仅24小时】【截止至12月24日0点】](https://linux.do/t/topic/3411752) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
 | linux.do | [【实时】【2026.12.23 9:16 稳】【继续扬帆起航！】新！NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个(已加入签到功…](https://linux.do/t/topic/3384027) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [刚飞升3级，居然多了AI总结功能甚至是免费的还是DS1214最新版！L站泰好力！这个理论上能反代出来吗？还是每个用户有一定额度？(仅技术讨论)](https://linux.do/t/topic/3409082) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [1000亿TokenUsage即将达成,就在今晚](https://linux.do/t/topic/3411064) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [【富可敌国】前几天错过了 001 活动的佬友们，这次又有机会了！飓星API双十二大放送，回帖留ID送3刀，服务周到，企业分区做缓存补偿，开票快](https://linux.do/t/topic/3348449) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [gpt6.3a纯代码写一张动图就花费了我11.5M token,太离谱了，这正常吗？](https://linux.do/t/topic/3411354) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [AWS免费试用还能开出来吗](https://linux.do/t/topic/3375650) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [发点免费大肥鱼](https://linux.do/t/topic/3411060) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [gemini 20x 这个gemini api的支付设置正确吗](https://linux.do/t/topic/3411333) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [有谁收到 Gemini免费畅享12个月 邮件么？](https://linux.do/t/topic/3410262) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用](https://linux.do/t/topic/3411027) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准](https://linux.do/t/topic/3410782) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
-| linux.do | [喜加一｜EPIC 限免（12.22）:「我在地府打麻将」](https://linux.do/t/topic/3410645) | — | linux.do | 论坛帖 | 国内 | 12-23 🆕 |
+| linux.do | [刚飞升3级，居然多了AI总结功能甚至是免费的还是DS1214最新版！L站泰好力！这个理论上能反代出来吗？还是每个用户有一定额度？(仅技术讨论)](https://linux.do/t/topic/3409082) | — | linux.do | 论坛帖 | 国内 | 12-23 |
+| linux.do | [1000亿TokenUsage即将达成,就在今晚](https://linux.do/t/topic/3411064) | — | linux.do | 论坛帖 | 国内 | 12-23 |
+| linux.do | [【富可敌国】前几天错过了 001 活动的佬友们，这次又有机会了！飓星API双十二大放送，回帖留ID送3刀，服务周到，企业分区做缓存补偿，开票快](https://linux.do/t/topic/3348449) | — | linux.do | 论坛帖 | 国内 | 12-23 |
+| linux.do | [gpt6.3a纯代码写一张动图就花费了我11.5M token,太离谱了，这正常吗？](https://linux.do/t/topic/3411354) | — | linux.do | 论坛帖 | 国内 | 12-23 |
+| linux.do | [AWS免费试用还能开出来吗](https://linux.do/t/topic/3375650) | — | linux.do | 论坛帖 | 国内 | 12-23 |
+| linux.do | [发点免费大肥鱼](https://linux.do/t/topic/3411060) | — | linux.do | 论坛帖 | 国内 | 12-23 |
+| linux.do | [gemini 20x 这个gemini api的支付设置正确吗](https://linux.do/t/topic/3411333) | — | linux.do | 论坛帖 | 国内 | 12-23 |
+| linux.do | [有谁收到 Gemini免费畅享12个月 邮件么？](https://linux.do/t/topic/3410262) | — | linux.do | 论坛帖 | 国内 | 12-23 |
+| linux.do | [Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用](https://linux.do/t/topic/3411027) | — | linux.do | 论坛帖 | 国内 | 12-23 |
+| linux.do | [救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准](https://linux.do/t/topic/3410782) | — | linux.do | 论坛帖 | 国内 | 12-23 |
+| linux.do | [喜加一｜EPIC 限免（12.22）:「我在地府打麻将」](https://linux.do/t/topic/3410645) | — | linux.do | 论坛帖 | 国内 | 12-23 |
 | linux.do | [关于我白嫖半个月 GPT 会员这件事](https://linux.do/t/topic/3409709) | — | linux.do | 论坛帖 | 国内 | 12-22 |
 | linux.do | [谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时](https://linux.do/t/topic/3409609) | — | linux.do | 论坛帖 | 国内 | 12-22 |
 | linux.do | [【RelayRouter】claude-opus-5-6 / claude-sonnet-5-6 重磅上新，最高优惠 82%｜留 ID 送最高50 元额度｜S…](https://linux.do/t/topic/3407088) | — | linux.do | 论坛帖 | 国内 | 12-22 |
