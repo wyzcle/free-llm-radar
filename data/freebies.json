@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T12:56:50+00:00",
-  "count": 636,
+  "updated_at": "2026-12-26T21:45:50+00:00",
+  "count": 644,
   "items": [
     {
       "id": "572986645cc0",
@@ -17,7 +17,7 @@
       "confidence": "official",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -51,7 +51,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -68,7 +68,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -102,7 +102,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -119,7 +119,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -136,7 +136,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -170,7 +170,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -187,7 +187,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -204,7 +204,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -221,7 +221,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -255,7 +255,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -272,7 +272,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -289,7 +289,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -1786,7 +1786,7 @@
       "confidence": "official",
       "tags": [],
       "discovered_at": "2026-09-03T00:17:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -2364,7 +2364,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-10-23T17:04:48+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -3996,7 +3996,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-17T20:52:33+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4285,7 +4285,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-23T23:51:09+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4336,7 +4336,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4353,7 +4353,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4370,7 +4370,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4387,7 +4387,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4406,7 +4406,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4425,7 +4425,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4444,7 +4444,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4463,7 +4463,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4482,7 +4482,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4501,7 +4501,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4520,7 +4520,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4539,7 +4539,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4558,7 +4558,7 @@
         "self-host"
       ],
       "discovered_at": "2026-11-26T21:28:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4798,7 +4798,7 @@
         "self-host"
       ],
       "discovered_at": "2026-12-04T20:46:35+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4815,7 +4815,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-06T20:27:51+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4883,7 +4883,7 @@
       "confidence": "official",
       "tags": [],
       "discovered_at": "2026-12-09T20:50:27+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -4900,7 +4900,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-11T09:13:25+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -5002,7 +5002,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-17T12:57:00+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -5869,7 +5869,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-18T21:55:42+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -5937,7 +5937,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-18T21:55:42+00:00",
-      "last_seen": "2026-12-25T13:40:28+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -7110,7 +7110,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-20T17:17:42+00:00",
-      "last_seen": "2026-12-26T05:48:03+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -7433,7 +7433,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-21T15:06:03+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -7571,7 +7571,7 @@
         "self-host"
       ],
       "discovered_at": "2026-12-22T00:29:58+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8098,7 +8098,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-22T23:00:41+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8387,7 +8387,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8421,7 +8421,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8438,7 +8438,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8455,7 +8455,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8472,7 +8472,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8489,7 +8489,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8506,7 +8506,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8523,7 +8523,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8540,7 +8540,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8557,7 +8557,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8574,7 +8574,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8591,7 +8591,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8608,7 +8608,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8625,7 +8625,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8642,7 +8642,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8659,7 +8659,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8676,7 +8676,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8710,7 +8710,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -8914,7 +8914,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-23T22:53:11+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -9033,7 +9033,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-24T05:58:43+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10223,7 +10223,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-25T22:49:47+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10240,7 +10240,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-25T22:49:47+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10257,7 +10257,7 @@
       "confidence": "list",
       "tags": [],
       "discovered_at": "2026-12-25T22:49:47+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10614,7 +10614,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-26T12:56:50+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10631,7 +10631,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-26T12:56:50+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10699,7 +10699,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-26T12:56:50+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10733,7 +10733,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-26T12:56:50+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10767,7 +10767,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-26T12:56:50+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10784,7 +10784,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-26T12:56:50+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10801,7 +10801,7 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-26T12:56:50+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     },
     {
@@ -10852,7 +10852,143 @@
       "confidence": "forum",
       "tags": [],
       "discovered_at": "2026-12-26T12:56:50+00:00",
-      "last_seen": "2026-12-26T12:56:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
+      "status": "active"
+    },
+    {
+      "id": "80c9ea473e7e",
+      "title": "Agent在调用API时，有大量图片会重复上传导致上传量大等待久怎么解决",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3422332",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-26T21:45:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
+      "status": "active"
+    },
+    {
+      "id": "0c01978d6e7c",
+      "title": "走投无路赛博乞讨，请求有多余GPT额度的佬帮忙优化小游戏",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3434354",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-26T21:45:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
+      "status": "active"
+    },
+    {
+      "id": "b0ced988fe87",
+      "title": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3436243",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-26T21:45:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
+      "status": "active"
+    },
+    {
+      "id": "bd47fb4db79c",
+      "title": "给codex一个什么任务能让她蹬一晚上，直到把额度消耗完",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3436030",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-26T21:45:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
+      "status": "active"
+    },
+    {
+      "id": "433f114489b9",
+      "title": "EPIC喜+1 | 假日特卖第11款免费领取《UNBEATABLE》【仅24小时】【截止至12月28日0点】",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3435902",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-26T21:45:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
+      "status": "active"
+    },
+    {
+      "id": "c1695b1b8d95",
+      "title": "gpt升级订阅会重置额度吗?比如说plus升级pro 听说和不同的区有关系? 智利会重置吗?",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3435569",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-26T21:45:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
+      "status": "active"
+    },
+    {
+      "id": "d4581cb2b874",
+      "title": "gpt free账号 可用来反代生图 一共400个 又补了100个 还有！",
+      "platform": "linux.do",
+      "kind": "forum",
+      "quota": null,
+      "expires": null,
+      "howto": null,
+      "url": "https://linux.do/t/topic/3434589",
+      "source_name": "linux.do",
+      "region": "cn",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-26T21:45:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
+      "status": "active"
+    },
+    {
+      "id": "09d3670a1e9d",
+      "title": "Request for Early Access to Free ZeroGPU Hosting for a Student ML Project",
+      "platform": "HF 论坛",
+      "kind": "forum",
+      "quota": "Hello Hugging Face Team and Community, I am a student developer working on an AI/ML portfolio project called DisasterIQ . The project uses: A fine-tuned RoBERTa model for disaster-related tweet classification. Sentence Transformers and DBSCAN for semantic clustering of related di",
+      "expires": null,
+      "howto": null,
+      "url": "https://discuss.huggingface.co/t/request-for-early-access-to-free-zerogpu-hosting-for-a-student-ml-project/194672",
+      "source_name": "rss",
+      "region": "global",
+      "confidence": "forum",
+      "tags": [],
+      "discovered_at": "2026-12-26T21:45:50+00:00",
+      "last_seen": "2026-12-26T21:45:50+00:00",
       "status": "active"
     }
   ]
