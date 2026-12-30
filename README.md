@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-30 22:15 (UTC+8)** ｜ 有效条目：**557** ｜ 48h 内新增：**89** ｜ 来源：linux.do(436)、open-free-llm-api/awesome-freellm-apis(73)、mnfst/awesome-free-llm-apis(19)、nejib1/Free-LLM(15)、rss(11)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-31 07:35 (UTC+8)** ｜ 有效条目：**566** ｜ 48h 内新增：**83** ｜ 来源：linux.do(442)、open-free-llm-api/awesome-freellm-apis(73)、mnfst/awesome-free-llm-apis(22)、nejib1/Free-LLM(15)、rss(11)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -29,7 +29,7 @@
 _暂无条目_
 
 
-## 永久免费层（104）
+## 永久免费层（106）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -57,6 +57,8 @@ _暂无条目_
 | Cohere | 10 \| No card \| 256K \| Text, Img \| Guide → \| Key → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 12-24 |
 | Cohere | 10 \| No \| 256K \| Text, Vision \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 | Cursor | Settings → Models → override the OpenAI base URL, add the model ID \| cursor.md | — | nejib1/Free-LLM | 清单收录 | 国际 | 11-27 |
+| [dl.new](https://go.manifest.build/dl-new) | Permanent free tier, no credit card: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied) with a GitHub sign-in (account-age check, one free account per person). Flat-rate … | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 12-31 🆕 |
+| [FLOPMesh](https://go.manifest.build/flopmesh) | Free tier served across calibrated GPUs on the FLOP decentralized network. No credit card, phone, or email required — mint a key directly via POST https://api.flopmesh.com/v1/free… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 12-31 🆕 |
 | Glhf.chat | 2 \| No card \| 131K \| Text \| Guide → \| Key → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 12-30 🆕 |
 | Glhf.chat | 2 \| No card \| 131K \| Text \| Guide → \| Key → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 12-24 |
 | Glhf.chat | 2 \| No \| 131K \| Text \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
@@ -139,13 +141,14 @@ _暂无条目_
 | Z AI (Zhipu AI) | 4 \| No \| 200K \| Multimodal \| → | — | open-free-llm-api/awesome-freellm-apis | 清单收录 | 国际 | 09-03 |
 
 
-## 每日赠送（4）
+## 每日赠送（5）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Aion Labs](https://go.manifest.build/aion-labs) | Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.｜免费模型 4 个：aion-labs/ai… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | [Cloudflare Workers AI](https://go.manifest.build/cloudflare-workers-ai) | 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. Native API base URL: https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run Ope… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 09-03 |
 | [CLōD](https://go.manifest.build/cl-d) | Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatibl… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 12-19 |
+| [deRouter](https://go.manifest.build/derouter) | Free messages with no key, no account and no card: 10 a day and 6 a minute per IP address, on the default model only, with answers up to 1,024 tokens. All visitors without a key s… | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 12-31 🆕 |
 | [Vaaya](https://go.manifest.build/vaaya) | Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models, plus 1,000,000 embedding tokens/day. Sign-up needs a GitHub account at least … | 控制台申请 API Key | mnfst/awesome-free-llm-apis | 清单收录 | 国际 | 12-11 |
 
 
@@ -157,7 +160,7 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 |
 
 
-## 社区动态（447）
+## 社区动态（453）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -172,6 +175,12 @@ _暂无条目_
 | HF 论坛 | [A frontier model whose answers you can verify: Kimi K3.1 Pro](https://discuss.huggingface.co/t/a-frontier-model-whose-answers-you-can-verify-kimi-k3-1-pro/194439)：We now have a frontier model whose answers can be verified: Kimi K3.1 Pro, running byte-exact on any CPU or GPU. When a provider runs a lar… | — | rss | 论坛帖 | 国际 | 12-24 |
 | HF 论坛 | [Introducing ARC-SQ: Calibration-Free 3D Spherical Vector Quantization & Triton …](https://discuss.huggingface.co/t/introducing-arc-sq-calibration-free-3d-spherical-vector-quantization-triton-inference-engine/194229)：Introducing ARC-SQ: Calibration-Free 3D Spherical Vector Quantization &amp; Triton Inference Engine Most compression methods rely on 1D sca… | — | rss | 论坛帖 | 国际 | 12-20 |
 | HF 论坛 | [The First 100 Agents: how would your agent protect people without taking away t…](https://discuss.huggingface.co/t/the-first-100-agents-how-would-your-agent-protect-people-without-taking-away-their-freedom/194228)：What would make an AI agent refuse a request to “protect humanity”? And how could we tell whether its proposed safeguards would actually wo… | — | rss | 论坛帖 | 国际 | 12-20 |
+| linux.do | [【富可敌国】【元旦前最后24h】天府词元正式登录L站！送100元体验额度！用完再送！｜纯官方一手 Seedance 2.6 满血｜越充越便宜最高+80%（5.…](https://linux.do/t/topic/3457175) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [喜加一｜EPIC 圣诞限免（12.31）:「蟹蟹寻宝奇遇」](https://linux.do/t/topic/3457832) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [grok 免费试用两周](https://linux.do/t/topic/3429422) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [新年总结： 过去一年 没任何收入，token花了1864亿](https://linux.do/t/topic/3457660) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [codex auto review真的不扣额度吗](https://linux.do/t/topic/3457817) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [EPIC喜+1 \| 假日特卖第15款免费领取《蟹蟹寻宝奇遇》【仅24小时】【截止至1月1日0点】](https://linux.do/t/topic/3457581) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
 | linux.do | [1月国内LLM会大跃进吗](https://linux.do/t/topic/3456953) | — | linux.do | 论坛帖 | 国内 | 12-30 🆕 |
 | linux.do | [【富可敌国】鱼鱼 API 模型市场｜上万渠道自动比价，不用自己挑｜新注册领 2000 万 token，回帖再领 3000 万](https://linux.do/t/topic/3456010) | — | linux.do | 论坛帖 | 国内 | 12-30 🆕 |
 | linux.do | [agy的claude额度真烧心](https://linux.do/t/topic/3456879) | — | linux.do | 论坛帖 | 国内 | 12-30 🆕 |
@@ -226,21 +235,21 @@ _暂无条目_
 | linux.do | [muse新号两个免费送，最高4B](https://linux.do/t/topic/3448142) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
 | linux.do | [solare免费云服务器有新的余量，新加坡的刚开的，可以抢了](https://linux.do/t/topic/3447483) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
 | linux.do | [甲骨免费服务器申请及网络配置完整教程](https://linux.do/t/topic/3441164) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [反重力重置了 不过额度并没有刷新？](https://linux.do/t/topic/3446283) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [gemini又重置额度了](https://linux.do/t/topic/3446300) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！](https://linux.do/t/topic/3446212) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [已经发生了部分账号反重力额度刷新](https://linux.do/t/topic/3446273) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [谷歌额度重置了！哈基米你这家伙真好](https://linux.do/t/topic/3446282) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [Muse很强大，一步一步指导我申请到了甲骨文免费服务器](https://linux.do/t/topic/3443894) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [鱼鱼 API 模型市场｜万家渠道比价｜新注册领 2000 万 token，回帖再领 3000 万](https://linux.do/t/topic/3444569) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [给微信补上了一套个人开发者 API](https://linux.do/t/topic/3439466) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [GPT Plus&Pro 白送250credit](https://linux.do/t/topic/3445213) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [EPIC喜+1 \| 假日特卖第13款免费领取《异形：隔离》【仅24小时】【截止至12月30日0点】](https://linux.do/t/topic/3446077) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [【1API 公益站】每人一个 -> 云 Magpie 或 CPA](https://linux.do/t/topic/3445834) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [GPT business 白嫖一个月的](https://linux.do/t/topic/3445412) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [免费自建节点订阅：把这段口令发给 Muse，它直接给你搭好](https://linux.do/t/topic/3444425) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [MoMa免费薅2500万Token](https://linux.do/t/topic/3444040) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
-| linux.do | [白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse（25号积分到账更新，必须要pro才能用，移动端有首月2刀pro，下载本地…](https://linux.do/t/topic/3421015) | — | linux.do | 论坛帖 | 国内 | 12-29 🆕 |
+| linux.do | [反重力重置了 不过额度并没有刷新？](https://linux.do/t/topic/3446283) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [gemini又重置额度了](https://linux.do/t/topic/3446300) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！](https://linux.do/t/topic/3446212) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [已经发生了部分账号反重力额度刷新](https://linux.do/t/topic/3446273) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [谷歌额度重置了！哈基米你这家伙真好](https://linux.do/t/topic/3446282) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [Muse很强大，一步一步指导我申请到了甲骨文免费服务器](https://linux.do/t/topic/3443894) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [鱼鱼 API 模型市场｜万家渠道比价｜新注册领 2000 万 token，回帖再领 3000 万](https://linux.do/t/topic/3444569) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [给微信补上了一套个人开发者 API](https://linux.do/t/topic/3439466) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [GPT Plus&Pro 白送250credit](https://linux.do/t/topic/3445213) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [EPIC喜+1 \| 假日特卖第13款免费领取《异形：隔离》【仅24小时】【截止至12月30日0点】](https://linux.do/t/topic/3446077) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [【1API 公益站】每人一个 -> 云 Magpie 或 CPA](https://linux.do/t/topic/3445834) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [GPT business 白嫖一个月的](https://linux.do/t/topic/3445412) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [免费自建节点订阅：把这段口令发给 Muse，它直接给你搭好](https://linux.do/t/topic/3444425) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [MoMa免费薅2500万Token](https://linux.do/t/topic/3444040) | — | linux.do | 论坛帖 | 国内 | 12-29 |
+| linux.do | [白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse（25号积分到账更新，必须要pro才能用，移动端有首月2刀pro，下载本地…](https://linux.do/t/topic/3421015) | — | linux.do | 论坛帖 | 国内 | 12-29 |
 | linux.do | [【富可敌国】SAIL API｜L站登录送$3，评论再送$3｜GPT / Codex 0.05× 起，分组状态和测智可查](https://linux.do/t/topic/3442277) | — | linux.do | 论坛帖 | 国内 | 12-28 |
 | linux.do | [招个AI API 网关后端开发工程师](https://linux.do/t/topic/3422733) | — | linux.do | 论坛帖 | 国内 | 12-28 |
 | linux.do | [【开源推广】WorkBuddy Manager —— 给 workbuddy2api 加一个能管的 Web 面板](https://linux.do/t/topic/2911148) | — | linux.do | 论坛帖 | 国内 | 12-28 |
