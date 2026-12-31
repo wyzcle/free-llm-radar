@@ -5,7 +5,7 @@
 > 网络说明：GitHub 清单与 OpenRouter 可直连；linux.do / HF 论坛走浏览器指纹通道（curl_cffi），
 > 直连或设置 `HTTPS_PROXY` 均可；Reddit 反爬严格，抓取失败时自动跳过，不影响其他源。
 
-最后更新：**2026-12-31 07:35 (UTC+8)** ｜ 有效条目：**566** ｜ 48h 内新增：**83** ｜ 来源：linux.do(442)、open-free-llm-api/awesome-freellm-apis(73)、mnfst/awesome-free-llm-apis(22)、nejib1/Free-LLM(15)、rss(11)、official-pages(2)、openrouter(1)
+最后更新：**2026-12-31 14:12 (UTC+8)** ｜ 有效条目：**576** ｜ 48h 内新增：**93** ｜ 来源：linux.do(452)、open-free-llm-api/awesome-freellm-apis(73)、mnfst/awesome-free-llm-apis(22)、nejib1/Free-LLM(15)、rss(11)、official-pages(2)、openrouter(1)
 
 ## 合规边界（先读这段）
 
@@ -160,7 +160,7 @@ _暂无条目_
 | [SiliconFlow 硅基流动](https://siliconflow.cn/pricing) | 免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。 ｜ 免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门… | 以官方页面说明为准 | official-pages | 官方 | 国内 | 12-10 |
 
 
-## 社区动态（453）
+## 社区动态（463）
 
 | 平台 | 内容 / 额度 | 领取 / 详情 | 来源 | 可信度 | 地区 | 发现 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -175,6 +175,16 @@ _暂无条目_
 | HF 论坛 | [A frontier model whose answers you can verify: Kimi K3.1 Pro](https://discuss.huggingface.co/t/a-frontier-model-whose-answers-you-can-verify-kimi-k3-1-pro/194439)：We now have a frontier model whose answers can be verified: Kimi K3.1 Pro, running byte-exact on any CPU or GPU. When a provider runs a lar… | — | rss | 论坛帖 | 国际 | 12-24 |
 | HF 论坛 | [Introducing ARC-SQ: Calibration-Free 3D Spherical Vector Quantization & Triton …](https://discuss.huggingface.co/t/introducing-arc-sq-calibration-free-3d-spherical-vector-quantization-triton-inference-engine/194229)：Introducing ARC-SQ: Calibration-Free 3D Spherical Vector Quantization &amp; Triton Inference Engine Most compression methods rely on 1D sca… | — | rss | 论坛帖 | 国际 | 12-20 |
 | HF 论坛 | [The First 100 Agents: how would your agent protect people without taking away t…](https://discuss.huggingface.co/t/the-first-100-agents-how-would-your-agent-protect-people-without-taking-away-their-freedom/194228)：What would make an AI agent refuse a request to “protect humanity”? And how could we tell whether its proposed safeguards would actually wo… | — | rss | 论坛帖 | 国际 | 12-20 |
+| linux.do | [豆包免费领鸡腿或者豆包额度](https://linux.do/t/topic/3459700) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [【开源】耗时几个月，做好了我的二次元额度小助理！！](https://linux.do/t/topic/3459679) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [Adaption Labs注册送1000 credits，免绑卡，可调DeepSeek/GLM API](https://linux.do/t/topic/3459332) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [【富可敌国】不用写代码接 API，打开网页直接当即梦用！天府词元功能全介绍：在线生视频（Seedance 2.6）/ 生图直转视频（Seedream 5.5）…](https://linux.do/t/topic/3459689) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [想白嫖，我想白嫖](https://linux.do/t/topic/3459013) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [workbuddy新年免费flash](https://linux.do/t/topic/3459079) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [AMD白嫖Token](https://linux.do/t/topic/3458705) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [pc 版豆包免费领麦当劳麦麦脆汁鸡（无需满减）](https://linux.do/t/topic/3458543) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [国内版workbuddy中三个Flash模型限免了，速蹬！](https://linux.do/t/topic/3458269) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
+| linux.do | [库迪新品免费喝](https://linux.do/t/topic/3458145) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
 | linux.do | [【富可敌国】【元旦前最后24h】天府词元正式登录L站！送100元体验额度！用完再送！｜纯官方一手 Seedance 2.6 满血｜越充越便宜最高+80%（5.…](https://linux.do/t/topic/3457175) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
 | linux.do | [喜加一｜EPIC 圣诞限免（12.31）:「蟹蟹寻宝奇遇」](https://linux.do/t/topic/3457832) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
 | linux.do | [grok 免费试用两周](https://linux.do/t/topic/3429422) | — | linux.do | 论坛帖 | 国内 | 12-31 🆕 |
